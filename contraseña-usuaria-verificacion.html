@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Confirmar código</title>
+
+    <link rel="stylesheet" href="./estilos/contraseña-usuaria-verificacion.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <button class="volver" onclick="history.back()"><p>‹</p></button>
+
+        <div class="encabezado">
+            <h1>Confirmar código</h1>
+            <p>Verifica tu correo electrónico</p>
+        </div>
+
+        <div class="tarjeta">
+
+            <div class="icono">
+                <svg viewBox="0 0 24 24">
+                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                    <path d="M3 7l9 6 9-6"></path>
+                </svg>
+            </div>
+
+            <h2>Confirma tu código</h2>
+
+            <p class="descripcion">
+                Ingresa el código de 4 dígitos que enviamos
+                a tu correo electrónico
+            </p>
+
+            <form id="formulario">
+
+                <div class="cuadritos">
+
+                    <input type="text" maxlength="1" class="codigo" inputmode="numeric" required>
+                    <input type="text" maxlength="1" class="codigo" inputmode="numeric" required>
+                    <input type="text" maxlength="1" class="codigo" inputmode="numeric" required>
+                    <input type="text" maxlength="1" class="codigo" inputmode="numeric" required>
+
+                </div>
+
+                <p id="mensaje"></p>
+
+                <div class="reenviar">
+
+                    <p>¿No recibiste el código?</p>
+
+                    <button type="button" id="btnReenviar">
+                        ↻ Reenviar código
+                    </button>
+
+                    <p class="contador">
+                        Puedes solicitar un nuevo código en
+                        <span id="tiempo">01:00</span>
+                    </p>
+
+                </div>
+
+                <button type="submit" class="boton" onclick="window.location.href='./contraseña-usuaria-confirmar.html'">
+                    Confirmar código
+                </button>
+
+            </form>
+
+            <a href="./inicio-sesion-usuaria.html" class="enlace">
+                Volver al inicio de sesión
+            </a>
+
+        </div>
+
+    </div>
+    <script src="./Java/contraseña-usuaria-verificacion.js"></script>
+</body>
+
+</html>

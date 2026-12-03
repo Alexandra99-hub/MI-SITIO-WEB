@@ -1,0 +1,1237 @@
+/* ====================================== */
+/* INICIO DE SESIÓN - ADMINISTRADOR SGW */
+/* ====================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+
+
+/* CONFIGURACIÓN GENERAL */
+
+.admin-app {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+
+    margin: auto;
+    padding: 25px 18px 20px;
+
+    background: linear-gradient(
+        145deg,
+        #e8d5ff,
+        #c99aff,
+        #f3eaff
+    );
+
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+}
+
+
+/* CÍRCULOS DIFUMINADOS */
+
+.admin-app::before {
+    content: "";
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    top: 20px;
+    right: -120px;
+
+    background: rgba(255,255,255,0.18);
+    border-radius: 50%;
+    filter: blur(15px);
+}
+
+.admin-app::after {
+    content: "";
+    position: absolute;
+
+    width: 190px;
+    height: 190px;
+
+    bottom: 100px;
+    left: -110px;
+
+    background: rgba(255,255,255,0.20);
+    border-radius: 50%;
+    filter: blur(18px);
+}
+
+
+/* ENCABEZADO */
+
+.admin-encabezado {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+
+/* LOGO */
+
+.admin-logo {
+    width: 145px;
+    height: 145px;
+
+    margin: 0 auto 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: radial-gradient(
+        circle,
+        rgba(255,255,255,0.35),
+        rgba(255,255,255,0.10) 55%,
+        transparent 75%
+    );
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 30px rgba(255,255,255,0.22),
+        0 0 55px rgba(255,255,255,0.12);
+}
+
+.admin-logo img {
+    width: 135px;
+    height: 135px;
+
+    object-fit: contain;
+}
+
+
+/* NOMBRE SGW */
+
+.admin-encabezado h1 {
+    font-family: "DM Serif Display", serif;
+
+    color: #35134e;
+    font-size: 34px;
+
+    margin-top: 5px;
+}
+
+.admin-encabezado p {
+    font-family: Arial, sans-serif;
+
+    color: #70469b;
+    font-size: 12px;
+
+    margin-top: 3px;
+}
+
+
+/* ETIQUETA DEL PANEL */
+
+.admin-etiqueta {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+
+    padding: 10px 20px;
+    margin-top: 22px;
+
+    background: rgba(255,255,255,0.55);
+
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 25px;
+
+    color: #7433a7;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.6px;
+}
+
+.admin-etiqueta span {
+    font-size: 17px;
+    color: #9146c4;
+}
+
+
+/* TARJETA DE INICIO DE SESIÓN */
+
+.admin-login {
+    background: rgba(255,255,255,0.96);
+
+    border-radius: 30px;
+
+    padding: 25px 22px 27px;
+    margin-top: 22px;
+
+    position: relative;
+    z-index: 2;
+
+    box-shadow:
+        0 10px 25px rgba(76,34,112,0.15);
+}
+
+
+/* ICONO ADMINISTRADOR */
+
+.admin-icono {
+    width: 76px;
+    height: 76px;
+
+    margin: 0 auto 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    background: linear-gradient(
+        145deg,
+        #f0ddff,
+        #dfbafa
+    );
+
+    border-radius: 23px;
+
+    color: #9146c4;
+    font-size: 38px;
+
+    box-shadow:
+        0 5px 12px rgba(145,70,196,0.18);
+}
+
+.admin-engranaje {
+    position: absolute;
+
+    right: -5px;
+    bottom: 3px;
+
+    font-size: 29px;
+
+    background: #e5c5fa;
+    border-radius: 50%;
+}
+
+
+/* ETIQUETA ADMINISTRADOR */
+
+.admin-rol {
+    display: block;
+    width: fit-content;
+
+    margin: 0 auto 12px;
+
+    padding: 7px 19px;
+
+    background: #f0ddff;
+    color: #8644bb;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+
+/* TÍTULO */
+
+.admin-login h2 {
+    font-family: "DM Serif Display", serif;
+
+    text-align: center;
+
+    color: #35134e;
+    font-size: 35px;
+
+    margin-bottom: 5px;
+}
+
+
+/* DESCRIPCIÓN */
+
+.admin-descripcion {
+    font-family: Arial, sans-serif;
+
+    text-align: center;
+
+    color: #806b91;
+
+    font-size: 12px;
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* ETIQUETAS */
+
+.admin-login label {
+    display: block;
+
+    color: #54366d;
+
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+
+/* CAMPOS */
+
+.admin-campo {
+    display: flex;
+    align-items: center;
+
+    background: #f7f0fc;
+
+    border: 1.5px solid #d9b5f3;
+    border-radius: 15px;
+
+    padding: 0 13px;
+    margin-bottom: 20px;
+
+    transition: 0.3s;
+}
+
+.admin-campo:focus-within {
+    border-color: #a66bd0;
+
+    box-shadow:
+        0 0 9px rgba(166,107,208,0.20);
+}
+
+.admin-campo span {
+    color: #9146c4;
+
+    font-size: 20px;
+    margin-right: 12px;
+}
+
+.admin-campo input {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    padding: 15px 0;
+
+    color: #49305b;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+}
+
+.admin-campo input::placeholder {
+    color: #a995b8;
+}
+
+
+/* RECUPERAR CONTRASEÑA */
+
+.admin-recuperar {
+    text-align: right;
+
+    margin-top: -7px;
+    margin-bottom: 22px;
+}
+
+.admin-recuperar a {
+    color: #9146c4;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+/* BOTÓN */
+
+.admin-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 15px;
+
+    background: linear-gradient(
+        100deg,
+        #b36bd8,
+        #8545b7
+    );
+
+    color: white;
+
+    border: none;
+    border-radius: 18px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 15px rgba(133,69,183,0.25);
+
+    transition: 0.3s;
+}
+
+.admin-btn:hover {
+    background: #7436a5;
+    transform: translateY(-2px);
+}
+
+.admin-btn span {
+    font-size: 23px;
+}
+
+
+/* AVISO DE ACCESO RESTRINGIDO */
+
+.admin-aviso {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    background: rgba(255,255,255,0.65);
+
+    border: 1px solid rgba(255,255,255,0.85);
+    border-radius: 22px;
+
+    padding: 17px;
+
+    margin-top: 20px;
+
+    position: relative;
+    z-index: 2;
+
+    box-shadow:
+        0 5px 15px rgba(76,34,112,0.08);
+}
+
+
+/* ICONO DEL AVISO */
+
+.admin-aviso-icono {
+    width: 55px;
+    height: 65px;
+    min-width: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    background: linear-gradient(
+        145deg,
+        #dfbafa,
+        #c18be8
+    );
+
+    clip-path: polygon(
+        50% 0,
+        95% 15%,
+        90% 65%,
+        50% 100%,
+        10% 65%,
+        5% 15%
+    );
+
+    color: white;
+    font-size: 24px;
+}
+
+.admin-aviso-icono small {
+    position: absolute;
+
+    bottom: 12px;
+    right: 7px;
+
+    font-size: 13px;
+}
+
+
+/* TEXTO DEL AVISO */
+
+.admin-aviso-texto {
+    border-left: 2px solid #b77bdf;
+
+    padding-left: 13px;
+}
+
+.admin-aviso-texto h3 {
+    font-family: Arial, sans-serif;
+
+    color: #70409a;
+    font-size: 15px;
+
+    margin-bottom: 6px;
+}
+
+.admin-aviso-texto p {
+    font-family: Arial, sans-serif;
+
+    color: #806b91;
+
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* PIE DE PÁGINA */
+
+.admin-footer {
+    text-align: center;
+
+    margin-top: 20px;
+    padding-bottom: 10px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.admin-linea {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    color: #9146c4;
+    font-size: 19px;
+
+    margin-bottom: 10px;
+}
+
+.admin-linea span {
+    width: 35%;
+    height: 1px;
+
+    background: rgba(145,70,196,0.45);
+}
+
+.admin-footer p {
+    color: #70469b;
+    font-size: 11px;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ADAPTACIÓN A PANTALLAS PEQUEÑAS */
+
+@media (max-width: 400px) {
+
+    body {
+        padding: 0;
+    }
+
+    .admin-app {
+        border-radius: 0;
+        padding: 20px 15px;
+    }
+
+    .admin-logo {
+        width: 125px;
+        height: 125px;
+    }
+
+    .admin-logo img {
+        width: 115px;
+        height: 115px;
+    }
+
+    .admin-login {
+        padding: 23px 18px;
+    }
+
+    .admin-login h2 {
+        font-size: 31px;
+    }
+
+}
+
+/* ====================================== */
+/* ADMINISTRADOR - DISEÑO PARA COMPUTADOR */
+/* ====================================== */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+
+    background: #f3eaff;
+    font-family: Arial, sans-serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.admin-app {
+    width: 100%;
+    max-width: 1150px;
+    min-height: 720px;
+
+    display: grid;
+
+    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-rows: auto auto auto;
+
+    align-items: center;
+    column-gap: 55px;
+    row-gap: 20px;
+
+    padding: 55px 65px;
+
+    background: linear-gradient(
+        145deg,
+        #e8d5ff,
+        #c99aff,
+        #f3eaff
+    );
+
+    border-radius: 35px;
+
+    position: relative;
+    overflow: hidden;
+
+    box-shadow: 0 15px 40px rgba(90,43,130,0.18);
+}
+
+/* DECORACIONES */
+
+.admin-app::before {
+    content: "";
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    top: -100px;
+    right: -100px;
+
+    background: rgba(255,255,255,0.20);
+    border-radius: 50%;
+
+    filter: blur(25px);
+}
+
+.admin-app::after {
+    content: "";
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    bottom: -130px;
+    left: -100px;
+
+    background: rgba(255,255,255,0.20);
+    border-radius: 50%;
+
+    filter: blur(25px);
+}
+
+
+/* ENCABEZADO - LADO IZQUIERDO */
+
+.admin-encabezado {
+    grid-column: 1;
+    grid-row: 1 / 3;
+
+    text-align: center;
+
+    position: relative;
+    z-index: 2;
+
+    padding: 20px;
+}
+
+.admin-logo {
+    width: 230px;
+    height: 230px;
+
+    margin: 0 auto 15px;
+}
+
+.admin-logo img {
+    width: 210px;
+    height: 210px;
+}
+
+.admin-encabezado h1 {
+    font-size: 55px;
+}
+
+.admin-encabezado p {
+    font-size: 15px;
+}
+
+.admin-etiqueta {
+    margin-top: 28px;
+    padding: 12px 22px;
+
+    font-size: 11px;
+}
+
+
+/* TARJETA DE INICIO DE SESIÓN - LADO DERECHO */
+
+.admin-login {
+    grid-column: 2;
+    grid-row: 1;
+
+    width: 100%;
+    max-width: 530px;
+
+    margin: auto;
+    padding: 38px 40px;
+
+    border-radius: 30px;
+}
+
+
+/* ICONO */
+
+.admin-icono {
+    width: 75px;
+    height: 75px;
+    margin-bottom: 15px;
+}
+
+
+/* TÍTULO */
+
+.admin-login h2 {
+    font-size: 38px;
+}
+
+.admin-descripcion {
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+
+/* CAMPOS */
+
+.admin-login label {
+    font-size: 13px;
+}
+
+.admin-campo {
+    margin-bottom: 22px;
+    border-radius: 14px;
+}
+
+.admin-campo input {
+    padding: 17px 0;
+    font-size: 13px;
+}
+
+
+/* BOTÓN */
+
+.admin-btn {
+    padding: 17px;
+    border-radius: 15px;
+    font-size: 14px;
+}
+
+
+/* AVISO DE SEGURIDAD */
+
+.admin-aviso {
+    grid-column: 2;
+    grid-row: 2;
+
+    width: 100%;
+    max-width: 530px;
+
+    margin: 0 auto;
+
+    padding: 20px 24px;
+    border-radius: 22px;
+}
+
+.admin-aviso-icono {
+    width: 65px;
+    height: 75px;
+    min-width: 65px;
+}
+
+.admin-aviso-texto h3 {
+    font-size: 16px;
+}
+
+.admin-aviso-texto p {
+    font-size: 12px;
+}
+
+
+/* PIE DE PÁGINA */
+
+.admin-footer {
+    grid-column: 1 / 3;
+    grid-row: 3;
+
+    width: 100%;
+    margin-top: 10px;
+}
+
+.admin-footer p {
+    font-size: 12px;
+}
+
+
+/* ADAPTACIÓN PARA VENTANAS MÁS PEQUEÑAS */
+
+@media (max-width: 850px) {
+
+    body {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    .admin-app {
+        max-width: 600px;
+        min-height: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    .admin-encabezado {
+        padding: 10px;
+    }
+
+    .admin-logo {
+        width: 150px;
+        height: 150px;
+    }
+
+    .admin-logo img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .admin-encabezado h1 {
+        font-size: 38px;
+    }
+
+    .admin-login {
+        max-width: 100%;
+        padding: 25px 20px;
+    }
+
+    .admin-aviso {
+        max-width: 100%;
+    }
+
+    .admin-footer {
+        margin-top: 5px;
+    }
+
+}
+/* CUADRO PRINCIPAL BLANCO */
+
+
+/* ====================================== */
+/* ADMINISTRADOR - AJUSTE PARA COMPUTADOR */
+/* ====================================== */
+
+body:has(.admin-app) {
+    min-height: 100vh;
+    margin: 0;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        135deg,
+        #e8d5ff,
+        #c99aff,
+        #b77be5,
+        #f3eaff
+    );
+}
+
+/* CUADRO PRINCIPAL BLANCO */
+
+.admin-app {
+    width: 100%;
+    max-width: 1000px;
+    height: calc(100vh - 24px);
+    min-height: 0;
+
+    margin: auto;
+    padding: 25px 45px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr auto auto;
+
+    align-items: center;
+    column-gap: 35px;
+    row-gap: 10px;
+
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 30px;
+
+    box-shadow: 0 12px 35px rgba(76, 34, 112, 0.18);
+
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* ENCABEZADO */
+
+.admin-encabezado {
+    grid-column: 1;
+    grid-row: 1 / 3;
+
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    padding: 10px;
+}
+
+/* LOGO */
+
+.admin-logo {
+    width: 155px;
+    height: 155px;
+    margin: 0 auto 8px;
+}
+
+.admin-logo img {
+    width: 145px;
+    height: 145px;
+}
+
+/* NOMBRE */
+
+.admin-encabezado h1 {
+    font-size: 38px;
+    margin-top: 3px;
+}
+
+.admin-encabezado p {
+    font-size: 12px;
+}
+
+.admin-etiqueta {
+    margin-top: 16px;
+    padding: 8px 17px;
+    font-size: 10px;
+}
+
+/* TARJETA DE INICIO DE SESIÓN */
+
+.admin-login {
+    grid-column: 2;
+    grid-row: 1;
+
+    width: 100%;
+    max-width: 390px;
+
+    margin: auto;
+    padding: 20px 25px;
+
+    background: #ffffff;
+    border-radius: 25px;
+}
+
+/* ICONO */
+
+.admin-icono {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 8px;
+    font-size: 30px;
+}
+
+.admin-engranaje {
+    font-size: 23px;
+}
+
+/* TÍTULOS */
+
+.admin-rol {
+    margin-bottom: 8px;
+    padding: 6px 15px;
+    font-size: 10px;
+}
+
+.admin-login h2 {
+    font-size: 28px;
+    margin-bottom: 4px;
+}
+
+.admin-descripcion {
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+/* CAMPOS */
+
+.admin-login label {
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.admin-campo {
+    margin-bottom: 13px;
+    padding: 0 11px;
+    border-radius: 12px;
+}
+
+.admin-campo span {
+    font-size: 17px;
+    margin-right: 9px;
+}
+
+.admin-campo input {
+    padding: 11px 0;
+    font-size: 11px;
+}
+
+/* RECUPERAR CONTRASEÑA */
+
+.admin-recuperar {
+    margin-top: -5px;
+    margin-bottom: 14px;
+}
+
+.admin-recuperar a {
+    font-size: 10px;
+}
+
+/* BOTÓN */
+
+.admin-btn {
+    padding: 11px;
+    border-radius: 13px;
+    font-size: 12px;
+}
+
+.admin-btn span {
+    font-size: 18px;
+}
+
+/* AVISO */
+
+.admin-aviso {
+    grid-column: 2;
+    grid-row: 2;
+
+    width: 100%;
+    max-width: 390px;
+
+    margin: 0 auto;
+    padding: 11px 14px;
+    gap: 10px;
+
+    border-radius: 18px;
+}
+
+.admin-aviso-icono {
+    width: 45px;
+    height: 53px;
+    min-width: 45px;
+    font-size: 20px;
+}
+
+.admin-aviso-icono small {
+    font-size: 11px;
+    bottom: 9px;
+    right: 5px;
+}
+
+.admin-aviso-texto {
+    padding-left: 9px;
+}
+
+.admin-aviso-texto h3 {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.admin-aviso-texto p {
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+/* PIE DE PÁGINA */
+
+.admin-footer {
+    grid-column: 1 / 3;
+    grid-row: 3;
+
+    width: 100%;
+    margin-top: 0;
+    padding-bottom: 0;
+}
+
+.admin-linea {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.admin-linea span {
+    width: 30%;
+}
+
+.admin-footer p {
+    font-size: 10px;
+}
+
+/* VENTANAS PEQUEÑAS */
+
+@media (max-width: 850px) {
+
+    body:has(.admin-app) {
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .admin-app {
+        width: 94%;
+        height: auto;
+        min-height: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 15px;
+        padding: 25px 20px;
+        margin: 0 auto;
+    }
+
+    .admin-encabezado {
+        width: 100%;
+    }
+
+    .admin-login,
+    .admin-aviso {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .admin-footer {
+        width: 100%;
+    }
+}
+
+/* FONDO MORADO DE TODA LA PANTALLA */
+
+body:has(.admin-app) {
+    margin: 0;
+    padding: 1px 0;
+
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #e8d5ff,
+        #c99aff,
+        #b77be5,
+        #f3eaff
+    );
+}
+
+/* ENCABEZADO */
+
+.admin-encabezado {
+    grid-column: 1;
+    grid-row: 1 / 3;
+
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+/* FORMULARIO */
+
+.admin-login {
+    grid-column: 2;
+    grid-row: 1;
+
+    width: 100%;
+    max-width: 390px;
+
+    margin: auto;
+    padding: 25px 30px;
+
+    background: #ffffff;
+    border-radius: 25px;
+}
+
+/* AVISO */
+
+.admin-aviso {
+    grid-column: 2;
+    grid-row: 2;
+
+    width: 100%;
+    max-width: 420px;
+
+    margin: 0 auto;
+}
+
+/* PIE DE PÁGINA */
+
+.admin-footer {
+    grid-column: 1 / 3;
+    grid-row: 3;
+}
+
+/* PANTALLAS PEQUEÑAS */
+
+@media (max-width: 850px) {
+
+    .admin-app {
+        width: 94%;
+        min-height: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        padding: 25px 20px;
+        margin: 20px auto;
+
+        gap: 18px;
+    }
+
+    .admin-encabezado {
+        width: 100%;
+    }
+
+    .admin-login {
+        width: 94%;
+        max-width: 390px;
+    }
+
+    .admin-aviso {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .admin-footer {
+        width: 100%;
+    }
+}

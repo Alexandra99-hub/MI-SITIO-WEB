@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #e9d5ff;
+    color: #4e1d78;
+}
+
+/* Fondo principal */
+.app {
+    width: 100%;
+    max-width: 450px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 30px 20px;
+
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        #f0ddff 0%,
+        #d9aaff 55%,
+        #e9d5ff 100%
+    );
+
+    border-radius: 35px;
+    box-shadow: 0 8px 30px #9e63d633;
+}
+
+/* Forma decorativa del fondo */
+.forma-fondo {
+    position: absolute;
+    top: -100px;
+    right: -70px;
+
+    width: 300px;
+    height: 350px;
+
+    background: #d5a4fa;
+    opacity: 0.35;
+
+    border-radius: 0 0 0 180px;
+    pointer-events: none;
+}
+
+/* Botón regresar */
+.volver {
+    position: relative;
+    z-index: 2;
+    width: 42px;
+    height: 42px;
+     font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+    border-radius: 50%;
+
+    text-decoration: none;
+    margin-bottom: 70px;
+}
+
+
+/* Tarjeta */
+.tarjeta {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    background: #ffffff;
+
+    border-radius: 35px;
+    padding: 25px 18px 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    box-shadow: 0 10px 25px #a66ad833;
+}
+
+/* Icono grande */
+.icono {
+    width: 105px;
+    height: 105px;
+    font-size: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f0e3ff;
+    border-radius: 50%;
+
+    margin-bottom: 20px;
+}
+
+.icono svg {
+    width: 48px;
+    height: 48px;
+
+    fill: none;
+    stroke: #702db0;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Título */
+.tarjeta h1 {
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+
+    margin-bottom: 18px;
+    color: #4e1d78;
+}
+
+/* Descripción */
+.descripcion {
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: center;
+
+    color: #6429a0;
+
+    margin-bottom: 25px;
+}
+
+/* Campo de contraseña */
+.campo-contrasena {
+    width: 100%;
+    min-height: 65px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0 15px;
+
+    border: 1.5px solid #c17aff;
+    border-radius: 22px;
+
+    background: #faf5ff;
+
+    margin-bottom: 25px;
+}
+
+.campo-contrasena:focus-within {
+    border: 2px solid #a54de8;
+}
+
+.candado {
+    width: 27px;
+    height: 27px;
+
+    flex-shrink: 0;
+
+    fill: none;
+    stroke: #762eb8;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.campo-contrasena input {
+    width: 100%;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+
+    color: #4e1d78;
+}
+
+.campo-contrasena input::placeholder {
+    color: #b58add;
+}
+
+/* Botón mostrar contraseña */
+.mostrar {
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #4e1d78;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.mostrar svg {
+    width: 27px;
+    height: 27px;
+
+    fill: none;
+    stroke: #702db0;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Caja de requisitos */
+.requisitos {
+    width: 100%;
+
+    background: #f3e6ff;
+    border-radius: 25px;
+
+    padding: 20px 18px;
+    margin-bottom: 25px;
+}
+
+/* Título de requisitos */
+.titulo-requisitos {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 15px;
+}
+
+.icono-info {
+    width: 35px;
+    height: 35px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #a85ce8,
+        #792dc2
+    );
+
+    color: white;
+    border-radius: 50%;
+
+    font-size: 23px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.titulo-requisitos h2 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #4e1d78;
+}
+
+/* Cada requisito */
+.requisito {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-top: 12px;
+    padding-left: 45px;
+}
+
+.check {
+    width: 22px;
+    height: 22px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #a65be0;
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.requisito p {
+    font-size: 13px;
+    color: #6429a0;
+}
+
+/* Requisito cumplido */
+.requisito.cumplido .check {
+    background: #5b2184;
+}
+
+.requisito.cumplido p {
+    color: #4e1d78;
+}
+
+/* Mensaje */
+#mensaje {
+    font-size: 12px;
+    text-align: center;
+    color: #8c39c4;
+
+    margin-bottom: 12px;
+}
+
+/* Botón validar */
+.btn-validar {
+    width: 100%;
+    min-height: 58px;
+
+    border: none;
+    border-radius: 22px;
+
+    background: linear-gradient(
+        90deg,
+        #a85ce8,
+        #c274f7
+    );
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 0 #8538c3,
+                0 10px 20px #a45ce833;
+
+    margin-bottom: 30px;
+}
+
+.btn-validar:hover {
+    background: linear-gradient(
+        90deg,
+        #9948dc,
+        #b565ed
+    );
+}
+
+/* Volver al login */
+.iniciar {
+    font-size: 14px;
+    font-weight: 700;
+
+    color: #6518b5;
+    text-decoration: none;
+
+    text-align: center;
+}
+
+.iniciar:hover {
+    text-decoration: underline;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 380px) {
+
+    .app {
+        padding: 25px 14px;
+    }
+
+    .volver {
+        margin-bottom: 45px;
+    }
+
+    .tarjeta {
+        padding: 25px 15px;
+    }
+
+    .tarjeta h1 {
+        font-size: 21px;
+    }
+
+    .descripcion {
+        font-size: 13px;
+    }
+
+    .requisitos {
+        padding: 18px 12px;
+    }
+
+    .titulo-requisitos h2 {
+        font-size: 12px;
+    }
+
+    .requisito {
+        padding-left: 30px;
+    }
+
+    .requisito p {
+        font-size: 12px;
+    }
+
+}

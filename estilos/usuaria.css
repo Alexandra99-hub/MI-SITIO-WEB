@@ -1,0 +1,499 @@
+
+:root {
+    --color-primario: #6E2CC6;
+    --color-fondo: #F3E9FF;
+    --color-suave: #E7D6FE;
+    --color-medio: #D8B6FD;
+    --color-acento: #C391FA;
+}
+
+/* Configuración general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    background: linear-gradient(160deg, var(--color-suave) 0%, var(--color-medio) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+/* Contenedor principal */
+.app {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 50% 36%, var(--color-acento) 0%, transparent 42%),
+        radial-gradient(ellipse at 100% 70%, var(--color-medio) 0%, transparent 45%),
+        linear-gradient(145deg, var(--color-fondo), var(--color-suave) 40%, var(--color-medio) 78%, var(--color-acento));
+    overflow: hidden;
+    position: relative;
+    padding: 20px 16px 16px;
+}
+
+/* Encabezado */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 42px;
+}
+
+.menu {
+    font-size: 30px;
+    color: var(--color-primario);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.notificacion {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-primario);
+    position: relative;
+    border: 2px solid var(--color-suave);
+    border-radius: 50%;
+    background: var(--color-fondo);
+    box-shadow: 0 4px 12px var(--color-primario);
+}
+
+.notificacion span {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    background: var(--color-acento);
+    border-radius: 50%;
+    top: 0;
+    right: -2px;
+}
+
+/* Bienvenida */
+.bienvenida {
+    text-align: center;
+    margin-top: 6px;
+}
+
+.bienvenida h2 {
+    color: var(--color-primario);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.bienvenida p {
+    color: var(--color-primario);
+    margin-top: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Zona SOS */
+.zona-sos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    min-height: 234px;
+    margin-top: 12px;
+}
+
+.circulo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 2px solid var(--color-fondo);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(10px);
+    box-shadow:
+        0 0 0 7px var(--color-suave),
+        0 0 0 14px var(--color-fondo),
+        0 0 30px var(--color-primario);
+}
+
+.boton-sos {
+    width: 174px;
+    height: 174px;
+    border-radius: 50%;
+    border: 7px solid var(--color-fondo);
+    background: radial-gradient(circle at 50% 28%, var(--color-acento), var(--color-primario) 62%);
+    color: var(--color-fondo);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 24px var(--color-primario), 0 0 20px var(--color-acento);
+    cursor: pointer;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    transition: transform 180ms ease-out;
+    transform: translate(0, 0);
+}
+
+.boton-sos.siguiendo-puntero {
+    transition: none;
+}
+
+.boton-sos strong {
+    font-size: 37px;
+    margin-top: 5px;
+}
+
+.campana {
+    font-size: 35px;
+}
+
+.instruccion-sos {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+    color: var(--color-primario);
+    font-size: 11px;
+}
+
+.modo-silencioso {
+    display: flex;
+    position: relative;
+    z-index: 1;
+    align-items: center;
+    gap: 7px;
+    margin-top: 24px;
+    padding: 3px 9px;
+    color: var(--color-primario);
+    font-size: 14px;
+    cursor: pointer;
+    background: var(--color-fondo);
+    border: 1px solid var(--color-medio);
+    border-radius: 16px;
+    box-shadow: 0 3px 9px var(--color-primario);
+}
+
+.modo-silencioso input {
+    accent-color: var(--color-primario);
+}
+
+.cancelar-alarma:not([hidden]) {
+    border: 0;
+    border-radius: 20px;
+    padding: 10px 18px;
+    background: var(--color-primario);
+    color: var(--color-fondo);
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.estado-alarma {
+    color: var(--color-primario);
+    font-size: 13px;
+    text-align: center;
+}
+
+.estado-alarma:empty {
+    display: none;
+}
+
+/* Ubicación */
+.ubicacion {
+    background: var(--color-fondo);
+    border: 2px solid var(--color-medio);
+    border-radius: 20px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    box-shadow: 0 6px 0 var(--color-acento), 0 10px 16px var(--color-primario);
+    margin-top: 16px;
+    margin-bottom: 14px;
+}
+
+.icono-ubicacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 46px;
+    font-size: 32px;
+}
+
+.escudo {
+    background: var(--color-primario);
+    color: var(--color-fondo);
+    width: 46px;
+    height: 52px;
+    clip-path: polygon(50% 0%, 95% 20%, 90% 75%, 50% 100%, 10% 75%, 5% 20%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.info-ubicacion {
+    flex: 1;
+    color: var(--color-primario);
+    font-size: 14px;
+}
+
+.info-ubicacion strong {
+    font-weight: 800;
+}
+
+.info-ubicacion p {
+    margin-top: 5px;
+}
+
+.flecha {
+    color: var(--color-primario);
+    font-size: 22px;
+}
+
+/* Tarjetas */
+.opciones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.tarjeta {
+    height: 96px;
+    background: linear-gradient(145deg, var(--color-fondo), var(--color-suave));
+    border: 2px solid var(--color-medio);
+    border-radius: 19px;
+    box-shadow: 0 5px 0 var(--color-acento), 0 9px 16px var(--color-primario);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--color-primario);
+    cursor: pointer;
+}
+
+.tarjeta span {
+    font-size: 30px;
+    color: var(--color-primario);
+    font-weight: bold;
+}
+
+.tarjeta h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+/* Navegación inferior */
+.navegacion {
+    position: absolute;
+    bottom: 8px;
+    left: 12px;
+    width: calc(100% - 24px);
+    height: 72px;
+    margin-top: 4px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 6px 12px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 26px;
+    box-shadow: 0 -2px 16px rgba(76, 29, 149, 0.15);
+}
+
+.nav-item {
+    width: 30%;
+    padding: 5px 0;
+    text-align: center;
+    color: var(--color-primario);
+    opacity: 0.68;
+    cursor: pointer;
+}
+
+.nav-item span {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.nav-item p {
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.nav-item.activo {
+    color: var(--color-primario);
+    background: var(--color-suave);
+    border-radius: 14px;
+    opacity: 1;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 350px) {
+    .zona-sos {
+        min-height: 234px;
+    }
+
+    .circulo {
+        width: 200px;
+        height: 200px;
+    }
+
+    .boton-sos {
+        width: 170px;
+        height: 170px;
+    }
+}
+
+@media (min-width: 600px) {
+    body {
+        align-items: flex-start;
+        padding: 24px;
+    }
+
+    .app {
+        min-height: 820px;
+        border-radius: 36px;
+        box-shadow: 0 20px 50px rgba(110, 44, 198, 0.3);
+    }
+}
+
+.panel-menu[hidden] {
+    display: none;
+}
+
+.panel-menu {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 20;
+    width: 260px;
+    max-width: calc(100% - 28px);
+    max-height: calc(100vh - 28px);
+    overflow-y: auto;
+    padding: 10px 14px;
+    background: rgba(251, 243, 255, 0.98);
+    border: 1px solid var(--color-medio);
+    border-radius: 20px;
+    box-shadow: 0 8px 26px rgba(76, 29, 149, 0.28);
+}
+
+.panel-menu-header {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 4px 0 10px;
+    border-bottom: 1px solid var(--color-medio);
+}
+
+.panel-menu-avatar {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-fondo);
+    background: var(--color-primario);
+    border: 3px solid var(--color-suave);
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+.panel-menu-saludo {
+    flex: 1;
+    min-width: 0;
+    color: var(--color-primario);
+}
+
+.panel-menu-saludo strong,
+.panel-menu-saludo span {
+    display: block;
+}
+
+.panel-menu-saludo strong {
+    font-size: 14px;
+}
+
+.panel-menu-saludo span {
+    margin-top: 2px;
+    font-size: 11px;
+}
+
+.panel-menu-cerrar {
+    padding: 0 2px;
+    border: 0;
+    background: transparent;
+    color: var(--color-primario);
+    cursor: pointer;
+    font-size: 26px;
+    line-height: 1;
+}
+
+.panel-menu-lista {
+    padding-top: 3px;
+}
+
+.menu-opcion {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr) 12px;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--color-suave);
+}
+
+.menu-opcion:last-child {
+    border-bottom: 0;
+}
+
+.menu-opcion h2 {
+    color: var(--color-primario);
+    font-size: 12px;
+}
+
+.menu-opcion p {
+    margin-top: 2px;
+    color: var(--color-primario);
+    font-size: 10px;
+    line-height: 1.25;
+}
+
+.menu-icono {
+    color: var(--color-primario);
+    font-size: 18px;
+    text-align: center;
+}
+
+.menu-flecha {
+    color: var(--color-primario);
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.menu-opcion-salir {
+    border-top: 1px solid var(--color-medio);
+    border-bottom: 0;
+    text-decoration: none;
+}

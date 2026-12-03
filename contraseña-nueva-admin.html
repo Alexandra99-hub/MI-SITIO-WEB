@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nueva contraseña - SGW</title>
+
+    <link rel="stylesheet" href="./estilos/contraseña-nueva-admin.css">
+</head>
+
+<body>
+
+    <main class="nueva-app">
+
+        <!-- DECORACIONES -->
+
+        <div class="circulo-decorativo circulo-uno"></div>
+        <div class="circulo-decorativo circulo-dos"></div>
+
+
+        <!-- ENCABEZADO -->
+
+        <section class="nueva-encabezado">
+
+            <div class="nueva-logo">
+                <img src="./imagenes/logo-inicio-sesion.png" alt="Logo SGW">
+            </div>
+
+            <h1>SGW</h1>
+
+            <p>A Smart Guardian for Women</p>
+
+            <div class="etiqueta-admin">
+                <span>✦</span>
+                SEGURIDAD ADMINISTRATIVA
+            </div>
+
+            <div class="mensaje-lateral">
+
+                <div class="icono-lateral">♢</div>
+
+                <h3>Protege tu acceso</h3>
+
+                <p>
+                    Mantén segura tu cuenta utilizando
+                    una contraseña personal que puedas
+                    recordar y que sea difícil de adivinar.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FORMULARIO -->
+
+        <section class="nueva-contenido">
+
+            <div class="icono-candado">
+                <span>♙</span>
+                <div class="mini-candado">✓</div>
+            </div>
+
+            <span class="subtitulo-nueva">
+                ACTUALIZACIÓN DE SEGURIDAD
+            </span>
+
+            <h2>Crea una nueva contraseña</h2>
+
+            <p class="descripcion">
+                Establece una nueva contraseña para tu cuenta
+                de administrador y confirma que los datos
+                sean iguales.
+            </p>
+
+
+            <form id="formNuevaContrasena" action="#" method="POST">
+
+                <!-- NUEVA CONTRASEÑA -->
+
+                <div class="campo-nueva">
+
+                    <label for="nuevaPassword">
+                        Nueva contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="nuevaPassword"
+                        name="nuevaPassword"
+                        placeholder="Ingresa tu nueva contraseña"
+                        minlength="8"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- REPETIR CONTRASEÑA -->
+
+                <div class="campo-nueva">
+
+                    <label for="confirmarPassword">
+                        Confirmar contraseña
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirmarPassword"
+                        name="confirmarPassword"
+                        placeholder="Repite tu nueva contraseña"
+                        minlength="8"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- RECOMENDACIÓN -->
+
+                <div class="recomendacion">
+
+                    <span class="icono-info">✧</span>
+
+                    <p>
+                        Utiliza al menos 8 caracteres para
+                        mantener protegida tu cuenta.
+                    </p>
+
+                </div>
+
+
+                <!-- BOTÓN -->
+
+                <button type="submit" class="boton-guardar">
+                    Guardar nueva contraseña
+                    <span>→</span>
+                </button>
+
+            </form>
+
+
+            <a href="./inicio-sesion-admin.html" class="volver-login">
+                ← Volver al inicio de sesión
+            </a>
+
+
+            <div class="nota-seguridad">
+                <span>♧</span>
+                <p>
+                    Tu seguridad y la información de las
+                    usuarias son nuestra prioridad.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+
+        <footer class="nueva-footer">
+            © 2026 SGW - A Smart Guardian for Women
+        </footer>
+
+    </main>
+        <script src="./Java/contraseña-nueva-admin.js"></script>
+</body>
+</html>

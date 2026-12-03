@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recuperar contraseña - SGW</title>
+
+    <link rel="stylesheet" href="./estilos/contraseña-admin.css">
+</head>
+
+<body>
+
+    <main class="recuperar-app">
+
+        <!-- SECCIÓN IZQUIERDA -->
+
+        <section class="recuperar-encabezado">
+
+            <div class="recuperar-logo">
+                <img src="./imagenes/logo-inicio-sesion.png" alt="Logo SGW">
+            </div>
+
+            <h1>SGW</h1>
+
+            <p class="subtitulo">
+                A Smart Guardian for Women
+            </p>
+
+            <div class="recuperar-etiqueta">
+                <span>✦</span>
+                PANEL ADMINISTRATIVO
+            </div>
+
+            <div class="mensaje-seguridad">
+
+                <span class="icono-seguridad">♢</span>
+
+                <h3>Tu seguridad es importante</h3>
+
+                <p>
+                    Protegemos el acceso a nuestra plataforma
+                    para mantener segura la información
+                    de nuestras usuarias.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECCIÓN DERECHA -->
+
+        <section class="recuperar-contenido">
+
+            <div class="icono-recuperar">
+                ✉
+                <span>🔑</span>
+            </div>
+
+            <span class="paso">RECUPERACIÓN DE ACCESO</span>
+
+            <h2>¿Olvidaste tu contraseña?</h2>
+
+            <p class="descripcion">
+                No te preocupes. Ingresa el correo electrónico
+                asociado a tu cuenta de administrador y te
+                enviaremos las instrucciones para recuperar
+                tu acceso.
+            </p>
+
+            <!-- FORMULARIO -->
+
+            <form id="formRecuperar">
+
+                <label for="correo">Correo electrónico</label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    placeholder="admin@sgw.com"
+                    required
+                >
+
+                <button type="submit">
+                    Enviar instrucciones
+                    <span>→</span>
+                </button>
+
+            </form>
+
+            <a href="Administrador.html" class="volver">
+                ← Volver al inicio de sesión
+            </a>
+
+            <div class="nota-recuperacion">
+
+                <span>🔒</span>
+
+                <p>
+                    El proceso de recuperación es privado
+                    y está destinado únicamente al personal
+                    autorizado.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PIE DE PÁGINA -->
+
+        <footer class="recuperar-footer">
+            © 2026 SGW - A Smart Guardian for Women
+        </footer>
+
+    </main>
+
+    <!-- ARCHIVO JAVASCRIPT -->
+
+    <script src="./Java/codigo-admin.js"></script>
+</body>
+</html>

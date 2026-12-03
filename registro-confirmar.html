@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cuenta creada</title>
+
+    <link rel="stylesheet" href="./estilos/registro-usuaria-confirmar.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Decoraciones del fondo -->
+        <div class="decoracion decoracion1"></div>
+        <div class="decoracion decoracion2"></div>
+
+        <!-- Encabezado -->
+        <header class="encabezado">
+
+            <h1>Crear tu cuenta</h1>
+
+            <p>¡Ya casi terminamos!</p>
+
+        </header>
+
+        <!-- Progreso -->
+        <div class="progreso">
+
+            <div class="linea"></div>
+
+            <div class="pasos">
+
+                <div class="paso completado">
+                    <span>✓</span>
+                    <p>Datos básicos</p>
+                </div>
+
+                <div class="paso completado">
+                    <span>✓</span>
+                    <p>Validación</p>
+                </div>
+
+                <div class="paso activo">
+                    <span>3</span>
+                    <p>Cuenta creada</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Tarjeta de cuenta creada -->
+        <main class="cuenta">
+
+            <!-- Icono de éxito -->
+            <div class="icono-exito">
+
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    width="45"
+                    height="45"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path d="M20 6 9 17l-5-5"></path>
+
+                </svg>
+
+            </div>
+
+            <h2>¡Cuenta creada!</h2>
+
+            <p class="descripcion">
+                Tu correo ha sido verificado y tu registro se completó correctamente.
+            </p>
+
+            <!-- Nombre de la usuaria -->
+            <div class="bienvenida">
+
+                <p>¡Bienvenida!</p>
+
+                <h3 id="nombreMostrar">Usuaria</h3>
+
+            </div>
+
+            <!-- Información -->
+            <div class="informacion">
+
+                <span class="icono-info">✓</span>
+
+                <p>
+                    Ya puedes iniciar sesión y comenzar a disfrutar de nuestra aplicación.
+                </p>
+
+            </div>
+
+            <!-- Botón iniciar sesión -->
+            <button  type="button"class="iniciar" id="btnIniciar">
+                Iniciar sesión
+            </button>
+
+            <!-- Volver al inicio -->
+            <a href="./inicio-sesion-usuaria.html" class="volver">
+                Ir al inicio
+            </a>
+
+        </main>
+
+    </div>
+
+    <script src="./Java/registro-usuaria-confirmar.js"></script>
+
+</body>
+</html>

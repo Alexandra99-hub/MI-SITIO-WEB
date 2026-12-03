@@ -1,0 +1,499 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #e8d5ff;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.app {
+    width: 100%;
+    max-width: 400px;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        145deg,
+        #e8d5ff,
+        #c99aff,
+        #f3eaff
+    );
+
+    position: relative;
+    margin: 0 auto;
+
+    padding: 25px 15px 35px;
+
+    overflow: hidden;
+}
+
+/* DECORACIONES */
+
+.decoracion {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.decoracion1 {
+    width: 180px;
+    height: 180px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    top: -50px;
+    right: -70px;
+}
+
+.decoracion2 {
+    width: 150px;
+    height: 150px;
+
+    background: rgba(255, 255, 255, 0.15);
+
+    top: 250px;
+    left: -80px;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    position: relative;
+    z-index: 1;
+
+    text-align: center;
+
+    padding-top: 15px;
+    margin-bottom: 25px;
+}
+
+.encabezado h1 {
+    font-family: "DM Serif Display", serif;
+    font-size: 25px;
+
+    color: #4e1d78;
+
+    margin-bottom: 8px;
+}
+
+.encabezado p {
+    color: #68428b;
+    font-size: 13px;
+}
+
+/* BOTÓN VOLVER */
+
+.volver {
+    width: 40px;
+    height: 40px;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5a189a;
+    text-decoration: none;
+    font-size: 25px;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* PROGRESO */
+
+.progreso {
+    position: relative;
+    margin: 25px 5px 30px;
+}
+
+/* LÍNEA COMPLETA */
+
+.linea {
+    height: 4px;
+
+    background: rgba(255, 255, 255, 0.8);
+
+    position: absolute;
+
+    top: 17px;
+    left: 12%;
+    right: 12%;
+}
+
+/* LÍNEA MORADA HASTA EL PASO 2 */
+
+.linea::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 50%;
+    height: 100%;
+
+    background: #4e1d78;
+
+    border-radius: 10px;
+}
+
+/* CONTENEDOR DE PASOS */
+
+.pasos {
+    display: flex;
+    justify-content: space-between;
+
+    position: relative;
+}
+
+/* CADA PASO */
+
+.paso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 33.33%;
+}
+
+/* CÍRCULOS */
+
+.paso span {
+    width: 34px;
+    height: 34px;
+
+    background: #e8d5ff;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #8b6aa9;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* PASO ACTIVO */
+
+.paso.activo span {
+    background: #4e1d78;
+    color: white;
+}
+
+/* PASO COMPLETADO */
+
+.paso.completado span {
+    background: #4e1d78;
+    color: white;
+}
+
+/* TEXTO DE LOS PASOS */
+
+.paso p {
+    font-size: 11px;
+
+    color: #4e1d78;
+
+    text-align: center;
+
+    margin-top: 8px;
+
+    white-space: normal;
+}
+
+/* TARJETA DE VALIDACIÓN */
+
+.validacion {
+    width: 100%;
+
+    background: #ffffff;
+
+    border-radius: 30px;
+
+    padding: 30px 18px 35px;
+
+    position: relative;
+    z-index: 1;
+
+    box-shadow:
+        0 10px 25px rgba(78, 29, 120, 0.15);
+
+    text-align: center;
+}
+
+/* ICONO CORREO */
+
+.icono-correo {
+    width: 90px;
+    height: 90px;
+
+    background: #f0e4ff;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #68428b;
+
+    margin: 0 auto 18px;
+}
+
+/* TÍTULO */
+
+.validacion h2 {
+    color: #35134f;
+
+    font-size: 25px;
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+/* DESCRIPCIÓN */
+
+.descripcion {
+    color: #68428b;
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+/* CORREO */
+
+.correo {
+    color: #241536;
+
+    font-size: 14px;
+
+    margin-bottom: 35px;
+
+    overflow-wrap: anywhere;
+}
+
+/* CONTENEDOR DEL CÓDIGO */
+
+.codigo-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+/* CASILLAS DEL CÓDIGO */
+
+.codigo {
+    width: 25%;
+    max-width: 65px;
+    height: 75px;
+
+    background: #f8f3ff;
+
+    border: 2px solid #d2a9ff;
+    border-radius: 18px;
+
+    color: #35134f;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+
+    text-align: center;
+
+    outline: none;
+
+    box-shadow:
+        0 8px 15px rgba(157, 92, 229, 0.15);
+
+    transition: 0.2s;
+}
+
+/* CASILLA SELECCIONADA */
+
+.codigo:focus {
+    border-color: #9d5ce5;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 3px rgba(157, 92, 229, 0.15);
+}
+
+/* MENSAJES */
+
+.mensaje {
+    min-height: 22px;
+
+    font-size: 12px;
+
+    margin-bottom: 15px;
+
+    color: #4e1d78;
+}
+
+.mensaje.error {
+    color: #c62828;
+}
+
+.mensaje.exito {
+    color: #27804a;
+}
+
+/* TEMPORIZADOR */
+
+.temporizador {
+    color: #68428b;
+
+    font-size: 12px;
+    line-height: 1.6;
+
+    margin-bottom: 12px;
+}
+
+.temporizador strong {
+    color: #4e1d78;
+    font-weight: 700;
+}
+
+/* REENVIAR CÓDIGO */
+
+.reenviar {
+    border: none;
+    background: transparent;
+
+    color: #4e1d78;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    margin-bottom: 30px;
+}
+
+.reenviar:disabled {
+    color: #a58bb9;
+    cursor: not-allowed;
+}
+
+/* BOTÓN VERIFICAR */
+
+.verificar {
+    width: 100%;
+    min-height: 55px;
+
+    border: none;
+    border-radius: 20px;
+
+    background: linear-gradient(
+        145deg,
+        #a45be5,
+        #c084fc
+    );
+
+    color: white;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 5px 0 #8238c6,
+        0 10px 15px rgba(157, 78, 224, 0.2);
+
+    transition: 0.2s;
+}
+
+/* EFECTO DEL BOTÓN */
+
+.verificar:active {
+    transform: translateY(3px);
+
+    box-shadow:
+        0 2px 0 #8238c6;
+}
+
+.verificar span {
+    font-size: 22px;
+}
+
+/* CAMBIAR CORREO */
+
+.cambiar {
+    display: block;
+
+    color: #4e1d78;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    margin-bottom: 10px;
+}
+
+/* PANTALLAS PEQUEÑAS */
+
+@media (max-width: 360px) {
+
+    .app {
+        padding: 20px 12px 30px;
+    }
+
+    .validacion {
+        padding: 25px 14px 30px;
+    }
+
+    .validacion h2 {
+        font-size: 22px;
+    }
+
+    .descripcion {
+        font-size: 14px;
+    }
+
+    .codigo {
+        height: 65px;
+        font-size: 25px;
+    }
+
+    .paso p {
+        font-size: 10px;
+    }
+
+}
+@media (min-width: 600px) {
+
+    .app {
+        min-height: 850px;
+        border-radius: 30px;
+        box-shadow: 0 10px 35px rgba(90, 43, 130, 0.2);
+    }
+
+}

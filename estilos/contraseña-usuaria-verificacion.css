@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    background: #e8d5ff;
+}
+
+/* Contenedor principal */
+
+.app {
+    width: 100%;
+    max-width: 400px;
+    min-height: 100vh;
+    padding: 25px 20px 35px;
+
+    background: linear-gradient(
+        180deg,
+        #d9b8ff,
+        #ead9ff,
+        #d8b5ff
+    );
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Botón regresar */
+
+.volver {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #60218d;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+}
+.volver p {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: -10px;
+    margin-left: -2px;
+}
+
+/* Encabezado */
+
+.encabezado {
+    text-align: center;
+
+    margin-top: 35px;
+    margin-bottom: 40px;
+}
+
+.encabezado h1 {
+    color: #4e1d78;
+
+    font-size: 32px;
+    font-family: "DM Serif Display", serif;
+
+    margin-bottom: 12px;
+}
+
+.encabezado p {
+    color: #673b91;
+    font-size: 16px;
+}
+
+/* Tarjeta principal */
+
+.tarjeta {
+    width: 100%;
+
+    background: white;
+    border-radius: 25px;
+
+    padding: 30px 20px 35px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 20px #7b3db52b;
+}
+
+/* Icono correo */
+
+.icono {
+    width: 75px;
+    height: 75px;
+
+    background: #f0e3ff;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 25px;
+}
+
+.icono svg {
+    width: 38px;
+    height: 38px;
+
+    stroke: #6731a0;
+    stroke-width: 1.8;
+    fill: none;
+}
+
+/* Títulos */
+
+.tarjeta h2 {
+    color: #35104f;
+
+    font-size: 23px;
+    font-family: "DM Serif Display", serif;
+
+    margin-bottom: 18px;
+}
+
+/* Descripción */
+
+.descripcion {
+    color: #75469e;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+}
+
+/* Cuatro cuadritos */
+
+.cuadritos {
+    display: flex;
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-bottom: 30px;
+}
+
+.codigo {
+    width: 52px;
+    height: 60px;
+
+    border: 1px solid #c58aff;
+    border-radius: 14px;
+
+    background: #faf5ff;
+
+    text-align: center;
+
+    font-size: 24px;
+    color: #4e1d78;
+
+    outline: none;
+
+    box-shadow: 0 5px 10px #b783e52b;
+}
+
+.codigo:focus {
+    border: 2px solid #a65ce5;
+
+    box-shadow: 0 5px 12px #b783e550;
+}
+
+/* Mensaje */
+
+#mensaje {
+    font-size: 13px;
+    color: #8b38b9;
+
+    margin-bottom: 20px;
+}
+
+/* Reenviar código */
+
+.reenviar {
+    margin-top: 10px;
+    margin-bottom: 35px;
+}
+
+.reenviar p {
+    color: #8653b4;
+
+    font-size: 14px;
+
+    margin-bottom: 15px;
+}
+
+#btnReenviar {
+    border: none;
+    background: transparent;
+
+    color: #75469e;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    margin-bottom: 20px;
+}
+
+#btnReenviar:disabled {
+    color: #bda3d8;
+    cursor: not-allowed;
+}
+
+/* Contador */
+
+.contador {
+    color: #8653b4;
+    font-size: 13px;
+}
+
+#tiempo {
+    color: #4e1d78;
+    font-weight: bold;
+}
+
+/* Botón confirmar */
+
+.boton {
+    width: 100%;
+    height: 50px;
+
+    border: none;
+    border-radius: 15px;
+
+    background: linear-gradient(
+        90deg,
+        #a65ce5,
+        #c078f5
+    );
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow: 0 4px 0 #8439c1;
+
+    margin-bottom: 30px;
+}
+
+.boton:active {
+    transform: translateY(3px);
+
+    box-shadow: 0 1px 0 #8439c1;
+}
+
+/* Enlace */
+
+.enlace {
+    display: inline-block;
+
+    color: #581b87;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+/* Pantallas grandes */
+
+@media (min-width: 600px) {
+    .app {
+        min-height: 850px;
+
+        border-radius: 30px;
+
+        box-shadow: 0 10px 35px
+            rgba(90, 43, 130, 0.2);
+    }
+}

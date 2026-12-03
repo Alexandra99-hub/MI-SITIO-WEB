@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SGW - Usuario</title>
+    <link rel="stylesheet" href="./estilos/inicio-sesion-usuaria.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header class="encabezado">
+
+           <div class="logo">
+    <img src="./imagenes/logo-inicio-sesion.png" alt="Logo SGW">
+</div>
+            <h1>SGW</h1>
+            <p>A Smart Guardian for Women</p>
+
+        </header>
+
+        <section class="login">
+
+            <span class="rol">USUARIA</span>
+
+            <h2>Inicia sesión</h2>
+
+            <p class="descripcion">
+                Te damos la bienvenida. Ingresa tus datos para continuar.
+            </p>
+
+            <form id="formInicioSesion">
+
+                <label for="correo">Correo electrónico</label>
+
+                <div class="campo">
+                    <span>✉</span>
+                    <input type="email" id="correo"
+                        placeholder="tucorreo@ejemplo.com" required>
+                </div>
+
+                <label for="contrasena">Contraseña</label>
+
+                <div class="campo">
+                    <span><svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#5A189A"><path d="M5.49,18q-0.62,0-1.06-0.44T4,16.5v-8Q4,7.88 4.44,7.44T5.5,7H6V5Q6,3.34 7.17,2.17T10,1t2.83,1.17T14,5V7h0.5q0.62,0 1.06,0.44T16,8.5v8q0,0.62-0.44,1.06T14.5,18H5.49ZM5.5,16.5h9v-8h-9v8Zm5.56-2.94q0.44-0.44 0.44-1.06q0-0.62-0.44-1.06T10,11q-0.62,0-1.06,0.44T8.5,12.5t0.44,1.06T10,14t1.06-0.44ZM7.5,7h5V5q0-1.04-0.73-1.77T10,2.5T8.23,3.23T7.5,5V7Zm-2,9.5v-8v8Z"/></svg></span>
+                    <input type="password" id="contrasena"
+                        placeholder="••••••••" required>
+                </div>
+
+                <div class="recuperar">
+                    <a href="./contraseña-usuaria-recuperar.html">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <button type="submit" class="btn-iniciar">
+                    Iniciar sesión
+                </button>
+
+            </form>
+
+            <div class="cambiar-rol">
+
+                <p>¿Todavia no estas registrado?</p>
+
+                <div class="enlaces-rol">
+                    <a href="./registro-datos.html">Registrate</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Tu seguridad es nuestra prioridad 💜</p>
+        </footer>
+
+    </main>
+
+<script>
+    document.getElementById("formInicioSesion").addEventListener("submit", function(event) {
+        event.preventDefault();
+        window.location.href = "./usuaria.html";
+    });
+</script>
+</body>
+</html>

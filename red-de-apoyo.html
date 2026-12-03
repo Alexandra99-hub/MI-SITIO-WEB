@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SGW · Mapa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./estilos/red-de-apoyo.css">
+</head>
+<body>
+
+<main class="app">
+
+  <header class="encabezado">
+    <a class="engranaje" href="#configuracion" aria-label="Abrir configuración">⚙️</a>
+
+    <img class="logo" src="./imagenes/logo-red-de-apoyo.png" alt="Logo de SGW: rostro de mujer con una flor sobre el mapa de Latinoamérica">
+    <h1>SGW</h1>
+    <p>Smart Guardian for Woman</p>
+  </header>
+
+  <div class="apoyo">
+    <span>💜 Eres parte de su red de apoyo</span>
+    <div class="en-vivo"><i></i>En vivo</div>
+  </div>
+
+  <section class="persona">
+    <div class="avatar" aria-hidden="true">👩</div>
+    <div class="datos">
+      <h2>María</h2>
+      <p class="lugar">📍 Ibagué, Tolima</p>
+      <p class="hora">⏱️ Actualizado hace 1 min</p>
+    </div>
+    <div class="distancia">
+      <strong>🚗 2,4 km</strong>
+      <small>de ti</small>
+    </div>
+  </section>
+
+  <section class="opciones">
+    <div class="tarjeta" role="button" tabindex="0"><span>📞</span><h3>Llamar</h3></div>
+    <div class="tarjeta" role="button" tabindex="0"><span>🧭</span><h3>Cómo llegar</h3></div>
+    <div class="tarjeta ancha" role="button" tabindex="0"><span>💬</span><h3>Enviar mensaje</h3></div>
+  </section>
+
+  <div class="espacio"></div>
+
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg>
+      Inicio
+    </a>
+    <a href="#" class="activo" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+      Mapa
+    </a>
+    <a href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.4-1.8h-4.8A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.8V3.5a1.5 1.5 0 0 0-3 0v.7A7 7 0 0 0 5 11v5l-2 2v1h18v-1z"/></svg>
+      Avisos
+    </a>
+    <a href="#">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2.5c-4.4 0-8 2.2-8 5v1.5h16v-1.5c0-2.8-3.6-5-8-5z"/></svg>
+      Perfil
+    </a>
+  </nav>
+
+  <!-- ===== Configuración (se abre con el engranaje) ===== -->
+  <div class="config" id="configuracion">
+    <a class="velo" href="#" aria-label="Cerrar configuración"></a>
+
+    <section class="panel" aria-label="Configuración">
+      <header class="panel-top">
+        <div class="panel-avatar" aria-hidden="true">👩</div>
+        <div class="panel-saludo">
+          <h2>Hola, Red de Apoyo</h2>
+          <p>la usuaria esta protegida</p>
+        </div>
+        <a class="cerrar" href="#" aria-label="Cerrar">✕</a>
+      </header>
+
+      <nav class="panel-lista">
+        <a class="opcion" href="#configuracion">
+          <span class="ico">👤</span>
+          <span class="texto"><b>Mi perfil</b><small>Nombre, teléfono, correo y datos de la cuenta.</small></span>
+          <i class="flecha">›</i>
+        </a>
+        <a class="opcion" href="#configuracion">
+          <span class="ico">👑</span>
+          <span class="texto"><b>Planes y beneficios</b><small>Consultar el plan actual y funciones adicionales.</small></span>
+          <i class="flecha">›</i>
+        </a>
+        <a class="opcion" href="#configuracion">
+          <span class="ico">🛡️</span>
+          <span class="texto"><b>Seguridad y permisos</b><small>Permisos de ubicación, cámara, micrófono y notificaciones.</small></span>
+          <i class="flecha">›</i>
+        </a>
+        <a class="opcion" href="#configuracion">
+          <span class="ico">🔔</span>
+          <span class="texto"><b>Notificaciones</b><small>Configurar avisos y alertas de la aplicación.</small></span>
+          <i class="flecha">›</i>
+        </a>
+        <a class="opcion" href="#configuracion">
+          <span class="ico">❓</span>
+          <span class="texto"><b>Ayuda y soporte</b><small>Preguntas frecuentes y contacto con soporte.</small></span>
+          <i class="flecha">›</i>
+        </a>
+        <a class="opcion" href="#configuracion">
+          <span class="ico">⚙️</span>
+          <span class="texto"><b>Configuración</b><small>Sonido SOS, apariencia y preferencias generales.</small></span>
+          <i class="flecha">›</i>
+        </a>
+        <a class="opcion" href="./principal.html">
+          <span class="ico">🚪</span>
+          <span class="texto"><b>Cerrar sesión</b><small>Salir de la cuenta de forma segura.</small></span>
+          <i class="flecha">›</i>
+        </a>
+      </nav>
+    </section>
+  </div>
+
+</main>
+
+</body>
+</html>

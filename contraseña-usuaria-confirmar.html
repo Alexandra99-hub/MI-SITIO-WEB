@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Validar contraseña</title>
+
+    <link rel="stylesheet" href="./estilos/contraseña-usuaria-confirmar.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Fondo decorativo -->
+        <div class="forma-fondo"></div>
+
+        <!-- Botón regresar -->
+        <a href="login.html" class="volver"><
+        </a>
+
+        <!-- Tarjeta principal -->
+        <main class="tarjeta">
+
+            <!-- Icono -->
+            <div class="icono">
+              🔒    
+            </div>
+
+            <h1>Valida tu contraseña</h1>
+
+            <p class="descripcion">
+                Ingresa tu contraseña para confirmar
+                que es correcta
+            </p>
+
+            <!-- Campo contraseña -->
+            <div class="campo-contrasena">
+
+                <svg class="candado" viewBox="0 0 24 24">
+                    <rect x="3" y="10" width="18" height="12" rx="2"></rect>
+                    <path d="M7 10V6a5 5 0 0 1 10 0v4"></path>
+                    <circle cx="12" cy="16" r="1"></circle>
+                    <path d="M12 17v2"></path>
+                </svg>
+
+                <input
+                    type="password"
+                    id="contrasena"
+                    placeholder="Ingresa tu contraseña"
+                    autocomplete="current-password"
+                >
+               
+                <button type="button" id="btnMostrar" class="mostrar" onclick="mostrarPassword('confirmar', this)">
+                    ◉
+                </button>
+
+            </div>
+
+            <!-- Requisitos -->
+            <div class="requisitos">
+
+                <div class="titulo-requisitos">
+                    <div class="icono-info">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#FFFFFF"><path d="M12.7,14.05L18.35,8.4l-1.4-1.45L12.7,11.2L10.55,9.1l-1.4,1.4l3.55,3.55ZM8,18q-0.82,0-1.41-0.59T6,16V4Q6,3.17 6.59,2.59T8,2H20q0.83,0 1.41,0.59T22,4V16q0,0.82-0.59,1.41T20,18H8Zm0-2H20V4H8V16ZM4,22q-0.82,0-1.41-0.59T2,20V6H4V20H18v2H4ZM8,4V16V4Z"/></svg>
+                    </div>
+                    <h2>Requisitos de la contraseña:</h2>
+                </div>
+
+                <div class="requisito" id="reqLongitud">
+                    <span class="check">✓</span>
+                    <p>Mínimo 8 caracteres</p>
+                </div>
+
+                <div class="requisito" id="reqMayuscula">
+                    <span class="check">✓</span>
+                    <p>Una letra mayúscula</p>
+                </div>
+
+                <div class="requisito" id="reqNumero">
+                    <span class="check">✓</span>
+                    <p>Un número</p>
+                </div>
+
+            </div>
+
+            <!-- Mensaje -->
+            <p id="mensaje"></p>
+
+            <!-- Botón -->
+            <button type="button" id="btnValidar" class="btn-validar">
+                Validar contraseña
+            </button>
+
+            <!-- Regresar al login -->
+            <a href="./inicio-sesion-usuaria.html" class="iniciar">
+                Volver al inicio de sesión
+            </a>
+
+        </main>
+
+    </div>
+
+    <script src="./Java/contraseña-usuaria-confirmacion.js"></script>
+
+</body>
+</html>

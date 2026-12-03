@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5eaff">
+    <title>SGW | Principal</title>
+    <link rel="stylesheet" href="./estilos/principal.css">
+</head>
+<body>
+    <main class="app">
+        <header class="brand">
+            <div class="brand__logo-frame">
+                <img class="brand__logo" src="./imagenes/logo-principal.png" alt="Logo SGW">
+            </div>
+            <h1 class="brand__name">SGW</h1>
+            <p class="brand__tagline">Smart Guardian for Woman</p>
+        </header>
+
+        <div class="divider" aria-hidden="true"><span></span><b>♥</b><span></span></div>
+
+        <section class="role-picker" aria-labelledby="role-title">
+            <h2 id="role-title">¿Cómo quieres usar SGW?</h2>
+            <p class="role-picker__hint">Elige tu rol para continuar</p>
+
+            <form class="role-form" action="#" method="get">
+                <fieldset class="role-options">
+                    <legend class="visually-hidden">Selecciona tu rol</legend>
+
+                    <label class="role-card role-card--protected">
+                        <input class="role-card__input" type="radio" name="rol" value="usuaria" checked>
+                        <span class="role-card__avatar" aria-hidden="true"><span>👩🏻</span></span>
+                        <span class="role-card__content">
+                            <span class="role-card__title">Soy usuaria</span>
+                            <span class="role-card__description">Usa el botón SOS y arma tu red de apoyo.</span>
+                        </span>
+                        <span class="role-card__check" aria-hidden="true">✓</span>
+                    </label>
+
+                    <label class="role-card role-card--support">
+                        <input class="role-card__input" type="radio" name="rol" value="apoyo">
+                        <span class="role-card__avatar role-card__avatar--group" aria-hidden="true"><span>👥</span></span>
+                        <span class="role-card__content">
+                            <span class="role-card__title">Soy red de apoyo</span>
+                            <span class="role-card__description">Cuida a alguien, ve su ubicación y recibe sus alertas.</span>
+                        </span>
+                        <span class="role-card__check" aria-hidden="true">✓</span>
+                    </label>
+                </fieldset>
+
+                <button class="continue-button" type="submit">
+                    Continuar <span class="continue-button__arrow" aria-hidden="true">›</span>
+                </button>
+            </form>
+
+            <p class="login-prompt">¿Ya tienes cuenta? <a href="./inicio-sesion-usuaria.html">Inicia sesión</a></p>
+        </section>
+    </main>
+    <script>
+        const roleForm = document.querySelector(".role-form");
+        const loginLink = document.querySelector(".login-prompt a");
+
+        function getLoginPage() {
+            const selectedRole = roleForm.querySelector('input[name="rol"]:checked');
+
+            if (!selectedRole) return null;
+            if (selectedRole.value === "usuaria") return "./inicio-sesion-usuaria.html";
+            if (selectedRole.value === "apoyo") return "./inicio-sesion-apoyo.html";
+            return null;
+        }
+
+        function navigateToLogin(event) {
+            event.preventDefault();
+            const loginPage = getLoginPage();
+            if (loginPage) window.location.href = loginPage;
+        }
+
+        roleForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+            const selectedRole = roleForm.querySelector('input[name="rol"]:checked');
+
+            if (selectedRole && (selectedRole.value === "usuaria" || selectedRole.value === "apoyo")) {
+                sessionStorage.setItem("registroRol", selectedRole.value);
+                window.location.href = "./registro-datos.html";
+            }
+        });
+        loginLink.addEventListener("click", navigateToLogin);
+    </script>
+</body>
+</html>

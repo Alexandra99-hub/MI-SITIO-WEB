@@ -1,0 +1,522 @@
+/* FUENTE */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #e8d5ff,
+        #c99aff,
+        #b77be5,
+        #f3eaff
+    );
+}
+
+
+/* CONTENEDOR PRINCIPAL */
+
+.recuperar-app {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 650px;
+
+    padding: 35px 45px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr auto;
+
+    align-items: center;
+    justify-items: center;
+    gap: 25px;
+
+    position: relative;
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 12px 35px rgba(76, 34, 112, 0.18);
+}
+
+
+/* CÍRCULOS DECORATIVOS */
+
+.recuperar-app::before {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    top: -100px;
+    right: -70px;
+
+    background: rgba(201, 154, 255, 0.15);
+
+    border-radius: 50%;
+    filter: blur(15px);
+}
+
+.recuperar-app::after {
+    content: "";
+
+    position: absolute;
+
+    width: 190px;
+    height: 190px;
+
+    bottom: 30px;
+    left: -100px;
+
+    background: rgba(201, 154, 255, 0.16);
+
+    border-radius: 50%;
+    filter: blur(18px);
+}
+
+
+/* ENCABEZADO IZQUIERDO */
+
+.recuperar-encabezado {
+    width: 100%;
+
+    text-align: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* LOGO */
+
+.recuperar-logo {
+    width: 155px;
+    height: 155px;
+
+    margin: 0 auto 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: radial-gradient(
+        circle,
+        rgba(201, 154, 255, 0.22),
+        transparent 70%
+    );
+
+    border-radius: 50%;
+}
+
+.recuperar-logo img {
+    width: 145px;
+    height: 145px;
+
+    object-fit: contain;
+}
+
+
+/* NOMBRE */
+
+.recuperar-encabezado h1 {
+    font-family: "DM Serif Display", serif;
+
+    color: #35134e;
+    font-size: 42px;
+}
+
+.subtitulo {
+    color: #70469b;
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+
+/* ETIQUETA */
+
+.recuperar-etiqueta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 20px;
+    padding: 10px 19px;
+
+    background: #f0ddff;
+    color: #7433a7;
+
+    border-radius: 25px;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.recuperar-etiqueta span {
+    font-size: 16px;
+}
+
+
+/* MENSAJE DE SEGURIDAD */
+
+.mensaje-seguridad {
+    max-width: 330px;
+
+    margin: 35px auto 0;
+    padding: 22px;
+
+    background: #f8f1ff;
+
+    border: 1px solid #ead6fa;
+    border-radius: 20px;
+}
+
+.icono-seguridad {
+    font-size: 28px;
+    color: #9146c4;
+}
+
+.mensaje-seguridad h3 {
+    margin: 10px 0;
+
+    color: #542476;
+    font-size: 16px;
+}
+
+.mensaje-seguridad p {
+    color: #806895;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* CONTENIDO DERECHO */
+
+.recuperar-contenido {
+    width: 100%;
+    max-width: 400px;
+
+    padding: 28px 30px;
+
+    background: #ffffff;
+
+    border-radius: 25px;
+
+    position: relative;
+    z-index: 2;
+
+    box-shadow:
+        0 10px 25px rgba(76, 34, 112, 0.12);
+}
+
+
+/* ICONO PRINCIPAL */
+
+.icono-recuperar {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    background: linear-gradient(
+        145deg,
+        #f0ddff,
+        #dfbafa
+    );
+
+    border-radius: 20px;
+
+    color: #9146c4;
+    font-size: 32px;
+}
+
+.icono-recuperar span {
+    position: absolute;
+
+    right: -9px;
+    bottom: -5px;
+
+    font-size: 20px;
+}
+
+
+/* ETIQUETA Y TÍTULO */
+
+.paso {
+    display: block;
+
+    margin-bottom: 10px;
+
+    text-align: center;
+
+    color: #a16ac9;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.recuperar-contenido h2 {
+    font-family: "DM Serif Display", serif;
+
+    color: #35134e;
+    font-size: 25px;
+
+    text-align: center;
+}
+
+.descripcion {
+    margin: 13px 0 23px;
+
+    color: #806895;
+    font-size: 12px;
+    line-height: 1.7;
+
+    text-align: center;
+}
+
+
+/* FORMULARIO */
+
+.recuperar-contenido label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #542476;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.recuperar-contenido input {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #e1c9f3;
+    border-radius: 12px;
+
+    background: #fcf9ff;
+
+    outline: none;
+
+    font-size: 12px;
+
+    transition: 0.3s;
+}
+
+.recuperar-contenido input:focus {
+    border-color: #a76bd0;
+
+    box-shadow:
+        0 0 0 3px rgba(167, 107, 208, 0.12);
+}
+
+
+/* BOTÓN */
+
+.recuperar-contenido button {
+    width: 100%;
+
+    margin-top: 19px;
+    padding: 13px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    border: none;
+    border-radius: 13px;
+
+    background: linear-gradient(
+        135deg,
+        #a45bcf,
+        #7836a8
+    );
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.recuperar-contenido button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 15px rgba(120, 54, 168, 0.25);
+}
+
+.recuperar-contenido button span {
+    font-size: 18px;
+}
+
+
+/* VOLVER AL LOGIN */
+
+.volver {
+    display: block;
+
+    margin-top: 20px;
+
+    text-align: center;
+
+    color: #9146c4;
+    font-size: 12px;
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.volver:hover {
+    color: #542476;
+}
+
+
+/* NOTA INFERIOR */
+
+.nota-recuperacion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 22px;
+    padding: 12px;
+
+    background: #f8f1ff;
+
+    border-radius: 13px;
+}
+
+.nota-recuperacion span {
+    font-size: 20px;
+}
+
+.nota-recuperacion p {
+    color: #806895;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+
+/* PIE DE PÁGINA */
+
+.recuperar-footer {
+    grid-column: 1 / 3;
+
+    width: 100%;
+
+    padding-top: 12px;
+
+    border-top: 1px solid #eadcf5;
+
+    color: #9879ae;
+    font-size: 10px;
+
+    text-align: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* TABLET Y CELULAR */
+
+@media (max-width: 850px) {
+
+    body {
+        align-items: flex-start;
+    }
+
+    .recuperar-app {
+        max-width: 600px;
+        min-height: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        padding: 25px 20px;
+        gap: 22px;
+    }
+
+    .recuperar-logo {
+        width: 125px;
+        height: 125px;
+    }
+
+    .recuperar-logo img {
+        width: 115px;
+        height: 115px;
+    }
+
+    .recuperar-encabezado h1 {
+        font-size: 35px;
+    }
+
+    .mensaje-seguridad {
+        margin-top: 20px;
+    }
+
+    .recuperar-contenido {
+        max-width: 420px;
+        padding: 23px 20px;
+    }
+
+    .recuperar-footer {
+        margin-top: 5px;
+    }
+}
+
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 400px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .recuperar-app {
+        padding: 20px 14px;
+    }
+
+    .recuperar-contenido h2 {
+        font-size: 25px;
+    }
+
+    .recuperar-contenido {
+        padding: 20px 16px;
+    }
+}

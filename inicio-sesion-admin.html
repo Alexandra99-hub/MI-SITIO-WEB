@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SGW - Administrador</title>
+
+    <link rel="stylesheet" href="./estilos/inicio-sesion-admin.css">
+
+</head>
+
+<body>
+
+    <main class="admin-app">
+
+        <!-- ENCABEZADO -->
+
+        <header class="admin-encabezado">
+
+            <div class="admin-logo">
+                <img src="./imagenes/logo-inicio-sesion.png" alt="Logo SGW">
+            </div>
+
+            <h1>SGW</h1>
+
+            <p>A Smart Guardian for Women</p>
+
+            <div class="admin-etiqueta">
+                <span>✓</span>
+                PANEL DE ADMINISTRACIÓN
+            </div>
+
+        </header>
+
+
+        <!-- FORMULARIO DE INICIO DE SESIÓN -->
+
+        <section class="admin-login">
+
+            <div class="admin-icono">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" height="48px" width="48px" fill="	#5A189A"><path d="M36.74,33.55q0.91-0.95 0.91-2.24t-0.91-2.2t-2.2-0.91T32.3,29.11t-0.95,2.2t0.95,2.24t2.24,0.95t2.2-0.95Zm-2.27,7.2q1.67,0 3.02-0.7t2.3-2q-1.3-0.7-2.6-1.05t-2.7-0.35T31.78,37T29.2,38.05q0.95,1.3 2.27,2t3,0.7ZM24,44q-6.9-1.6-11.45-7.83T8,21.9V9.95l16-6l16,6v13.5q-0.7-0.35-1.5-0.63T37,22.45V12.05L24,7.25l-13,4.8V21.9q0,3.8 1.23,7t3.13,5.63t4.2,4.02T24,40.85q0.3,0.6 0.9,1.35t1,1.15q-0.45,0.25-0.95,0.38T24,44Zm10.63,0Q30.75,44 28,41.23t-2.75-6.58q0-3.92 2.75-6.69t6.65-2.76q3.85,0 6.63,2.76t2.77,6.69q0,3.8-2.77,6.58T34.63,44ZM24,24.05Z"/></svg>
+                <span class="admin-engranaje"></span>
+            </div>
+
+            <span class="admin-rol">
+                ADMINISTRADOR
+            </span>
+
+            <h2>Bienvenida</h2>
+
+            <p class="admin-descripcion">
+                Ingresa tus credenciales para acceder
+                al panel de administración de SGW.
+            </p>
+
+
+            <form id="formInicioSesionAdmin">
+
+                <!-- CORREO -->
+
+                <label for="admin-correo">
+                    Correo Institucional
+                </label>
+
+                <div class="admin-campo">
+
+                    <span>✉</span>
+
+                    <input
+                        type="email"
+                        id="admin-correo"
+                        placeholder="admin@ejemplo.com"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- CONTRASEÑA -->
+
+                <label for="admin-contrasena">
+                    Contraseña
+                </label>
+
+                <div class="admin-campo">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 18 18" height="18px" width="18px" fill="#5A189A"><path d="M5.49,18q-0.62,0-1.06-0.44T4,16.5v-8Q4,7.88 4.44,7.44T5.5,7H6V5Q6,3.34 7.17,2.17T10,1t2.83,1.17T14,5V7h0.5q0.62,0 1.06,0.44T16,8.5v8q0,0.62-0.44,1.06T14.5,18H5.49ZM5.5,16.5h9v-8h-9v8Zm5.56-2.94q0.44-0.44 0.44-1.06q0-0.62-0.44-1.06T10,11q-0.62,0-1.06,0.44T8.5,12.5t0.44,1.06T10,14t1.06-0.44ZM7.5,7h5V5q0-1.04-0.73-1.77T10,2.5T8.23,3.23T7.5,5V7Zm-2,9.5v-8v8Z"/></svg>
+
+                    <input
+                        type="password"
+                        id="admin-contrasena"
+                        placeholder="••••••••"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- RECUPERAR CONTRASEÑA -->
+
+                <div class="admin-recuperar">
+
+                    <a href="./contraseña-admin.html">
+                        ¿Olvidaste tu contraseña?
+                    </a>
+
+                </div>
+
+
+                <!-- BOTÓN -->
+
+                <button type="submit" class="admin-btn">
+                    Acceder al panel
+                    <span>→</span>
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- AVISO DE SEGURIDAD -->
+
+        <div class="admin-aviso">
+
+            <div class="admin-aviso-icono">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" height="45px" width="38px" fill="	#5A189A"><path d="M36.74,33.55q0.91-0.95 0.91-2.24t-0.91-2.2t-2.2-0.91T32.3,29.11t-0.95,2.2t0.95,2.24t2.24,0.95t2.2-0.95Zm-2.27,7.2q1.67,0 3.02-0.7t2.3-2q-1.3-0.7-2.6-1.05t-2.7-0.35T31.78,37T29.2,38.05q0.95,1.3 2.27,2t3,0.7ZM24,44q-6.9-1.6-11.45-7.83T8,21.9V9.95l16-6l16,6v13.5q-0.7-0.35-1.5-0.63T37,22.45V12.05L24,7.25l-13,4.8V21.9q0,3.8 1.23,7t3.13,5.63t4.2,4.02T24,40.85q0.3,0.6 0.9,1.35t1,1.15q-0.45,0.25-0.95,0.38T24,44Zm10.63,0Q30.75,44 28,41.23t-2.75-6.58q0-3.92 2.75-6.69t6.65-2.76q3.85,0 6.63,2.76t2.77,6.69q0,3.8-2.77,6.58T34.63,44ZM24,24.05Z"/></svg>
+                <small>🔒</small>
+            </div>
+
+            <div class="admin-aviso-texto">
+
+                <h3>Acceso restringido</h3>
+
+                <p>
+                    Esta sección está destinada exclusivamente
+                    al personal autorizado para gestionar SGW.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PIE DE PÁGINA -->
+
+        <footer class="admin-footer">
+
+            <div class="admin-linea">
+                <span></span>
+                ♥️
+                <span></span>
+            </div>
+
+            <p>
+                SGW · Tu seguridad es nuestra prioridad 💜
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script>
+        document.getElementById("formInicioSesionAdmin").addEventListener("submit", function(event) {
+            event.preventDefault();
+            window.location.href = "./administrador.html";
+        });
+    </script>
+</body>
+</html>

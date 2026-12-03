@@ -1,0 +1,603 @@
+/* ============================= */
+/* CONFIGURACIÓN GENERAL */
+/* ============================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #e8d5ff,
+        #c99aff,
+        #b77be5,
+        #f3eaff
+    );
+}
+
+
+/* ============================= */
+/* CONTENEDOR PRINCIPAL */
+/* ============================= */
+
+.nueva-app {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 650px;
+
+    padding: 35px 45px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr auto;
+
+    align-items: center;
+    justify-items: center;
+    gap: 25px;
+
+    position: relative;
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 15px 40px rgba(76, 34, 112, 0.17);
+}
+
+
+/* ============================= */
+/* CÍRCULOS DECORATIVOS */
+/* ============================= */
+
+.circulo-decorativo {
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(15px);
+    pointer-events: none;
+}
+
+.circulo-uno {
+    width: 230px;
+    height: 230px;
+
+    top: -120px;
+    right: -90px;
+
+    background: rgba(201, 154, 255, 0.20);
+}
+
+.circulo-dos {
+    width: 190px;
+    height: 190px;
+
+    bottom: 30px;
+    left: -110px;
+
+    background: rgba(183, 123, 229, 0.15);
+}
+
+
+/* ============================= */
+/* ENCABEZADO IZQUIERDO */
+/* ============================= */
+
+.nueva-encabezado {
+    width: 100%;
+
+    text-align: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* LOGO */
+
+.nueva-logo {
+    width: 150px;
+    height: 150px;
+
+    margin: 0 auto 8px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: radial-gradient(
+        circle,
+        #f0ddff,
+        rgba(240, 221, 255, 0.15) 70%
+    );
+
+    border-radius: 50%;
+}
+
+.nueva-logo img {
+    width: 140px;
+    height: 140px;
+
+    object-fit: contain;
+}
+
+
+/* NOMBRE */
+
+.nueva-encabezado h1 {
+    color: #35134e;
+
+    font-family: "DM Serif Display", serif;
+    font-size: 40px;
+    font-weight: normal;
+}
+
+.nueva-encabezado > p {
+    margin-top: 3px;
+
+    color: #8963a8;
+    font-size: 12px;
+}
+
+
+/* ETIQUETA ADMINISTRATIVA */
+
+.etiqueta-admin {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 20px;
+    padding: 10px 18px;
+
+    background: #f1e3ff;
+
+    border-radius: 25px;
+
+    color: #7836a8;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.6px;
+}
+
+.etiqueta-admin span {
+    font-size: 16px;
+}
+
+
+/* MENSAJE LATERAL */
+
+.mensaje-lateral {
+    max-width: 330px;
+
+    margin: 35px auto 0;
+    padding: 23px;
+
+    background: #faf5ff;
+
+    border: 1px solid #ebd9fa;
+    border-radius: 20px;
+}
+
+.icono-lateral {
+    color: #a45bcf;
+    font-size: 30px;
+}
+
+.mensaje-lateral h3 {
+    margin: 10px 0;
+
+    color: #542476;
+    font-size: 16px;
+}
+
+.mensaje-lateral p {
+    color: #806895;
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* ============================= */
+/* TARJETA DERECHA */
+/* ============================= */
+
+.nueva-contenido {
+    width: 100%;
+    max-width: 410px;
+
+    padding: 27px 30px;
+
+    position: relative;
+    z-index: 2;
+
+    background: #ffffff;
+
+    border: 1px solid #f0e4fa;
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 28px rgba(76, 34, 112, 0.11);
+}
+
+
+/* ============================= */
+/* ICONO PRINCIPAL */
+/* ============================= */
+
+.icono-candado {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 13px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    background: linear-gradient(
+        145deg,
+        #f1e2ff,
+        #dfc0f7
+    );
+
+    border-radius: 20px;
+
+    color: #7836a8;
+    font-size: 31px;
+}
+
+.mini-candado {
+    width: 22px;
+    height: 22px;
+
+    position: absolute;
+    right: -7px;
+    bottom: -5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #ffffff;
+
+    border: 2px solid #e6d0f7;
+    border-radius: 50%;
+
+    color: #9146c4;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* ============================= */
+/* TÍTULOS Y DESCRIPCIÓN */
+/* ============================= */
+
+.subtitulo-nueva {
+    display: block;
+
+    margin-bottom: 9px;
+
+    text-align: center;
+
+    color: #a16ac9;
+
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nueva-contenido h2 {
+    color: #45215f;
+
+    font-family: "DM Serif Display", serif;
+    font-size: 27px;
+    font-weight: normal;
+    line-height: 1.2;
+
+    text-align: center;
+}
+
+.descripcion {
+    margin: 12px 0 22px;
+
+    color: #806895;
+
+    font-size: 11px;
+    line-height: 1.7;
+
+    text-align: center;
+}
+
+
+/* ============================= */
+/* CAMPOS */
+/* ============================= */
+
+.campo-nueva {
+    margin-bottom: 16px;
+}
+
+.campo-nueva label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #542476;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.campo-nueva input {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    background: #fcf9ff;
+
+    border: 1px solid #e1c9f3;
+    border-radius: 12px;
+
+    outline: none;
+
+    color: #542476;
+    font-size: 11px;
+
+    transition: 0.3s;
+}
+
+.campo-nueva input:focus {
+    border-color: #a76bd0;
+
+    box-shadow:
+        0 0 0 3px rgba(167, 107, 208, 0.12);
+}
+
+.campo-nueva input::placeholder {
+    color: #b6a2c6;
+}
+
+
+/* ============================= */
+/* RECOMENDACIÓN */
+/* ============================= */
+
+.recomendacion {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 4px;
+    padding: 11px;
+
+    background: #faf5ff;
+
+    border-radius: 12px;
+}
+
+.icono-info {
+    color: #a45bcf;
+    font-size: 22px;
+}
+
+.recomendacion p {
+    color: #806895;
+
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+
+/* ============================= */
+/* BOTÓN GUARDAR */
+/* ============================= */
+
+.boton-guardar {
+    width: 100%;
+
+    margin-top: 19px;
+    padding: 13px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #a45bcf,
+        #7836a8
+    );
+
+    border: none;
+    border-radius: 13px;
+
+    color: white;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.boton-guardar:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 16px rgba(120, 54, 168, 0.23);
+}
+
+.boton-guardar span {
+    font-size: 18px;
+}
+
+
+/* ============================= */
+/* VOLVER AL LOGIN */
+/* ============================= */
+
+.volver-login {
+    display: block;
+
+    margin-top: 17px;
+
+    text-align: center;
+
+    color: #9146c4;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.volver-login:hover {
+    color: #542476;
+}
+
+
+/* ============================= */
+/* NOTA DE SEGURIDAD */
+/* ============================= */
+
+.nota-seguridad {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    margin-top: 19px;
+    padding: 11px;
+
+    background: #f8f1ff;
+
+    border-radius: 12px;
+}
+
+.nota-seguridad span {
+    color: #a45bcf;
+    font-size: 21px;
+}
+
+.nota-seguridad p {
+    color: #806895;
+
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+
+/* ============================= */
+/* PIE DE PÁGINA */
+/* ============================= */
+
+.nueva-footer {
+    grid-column: 1 / 3;
+
+    width: 100%;
+
+    padding-top: 12px;
+
+    border-top: 1px solid #eadcf5;
+
+    color: #9879ae;
+
+    font-size: 10px;
+    text-align: center;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* ============================= */
+/* TABLET Y CELULAR */
+/* ============================= */
+
+@media (max-width: 850px) {
+
+    body {
+        align-items: flex-start;
+    }
+
+    .nueva-app {
+        max-width: 600px;
+        min-height: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        padding: 25px 20px;
+        gap: 22px;
+    }
+
+    .nueva-logo {
+        width: 120px;
+        height: 120px;
+    }
+
+    .nueva-logo img {
+        width: 110px;
+        height: 110px;
+    }
+
+    .nueva-encabezado h1 {
+        font-size: 34px;
+    }
+
+    .mensaje-lateral {
+        margin-top: 20px;
+    }
+
+    .nueva-contenido {
+        max-width: 420px;
+        padding: 23px 20px;
+    }
+}
+
+
+/* ============================= */
+/* CELULARES PEQUEÑOS */
+/* ============================= */
+
+@media (max-width: 400px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .nueva-app {
+        padding: 20px 14px;
+    }
+
+    .nueva-contenido {
+        padding: 20px 16px;
+    }
+
+    .nueva-contenido h2 {
+        font-size: 24px;
+    }
+}

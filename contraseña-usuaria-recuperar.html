@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recuperar contraseña</title>
+
+    <link rel="stylesheet" href="./estilos/contraseña-usuaria-recuperar.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Decoraciones -->
+        <div class="decoracion decoracion1"></div>
+        <div class="decoracion decoracion2"></div>
+
+        <!-- Encabezado -->
+        <header class="encabezado">
+
+            <a href="login.html" class="volver"><</a>
+
+            <h1>Recuperar contraseña</h1>
+
+            <p>Vuelve a acceder a tu cuenta usuaria</p>
+
+        </header>
+
+        <!-- Tarjeta -->
+        <main class="recuperar">
+
+            <!-- Icono -->
+            <div class="icono">
+                <span>🔒</span>
+            </div>
+
+            <h2 id="titulo">¿Olvidaste tu contraseña?</h2>
+
+            <p class="descripcion" id="descripcion">
+                Ingresa el correo electrónico que utilizaste para registrarte.
+            </p>
+
+            <!-- CORREO -->
+            <div id="pasoCorreo">
+
+                <label for="correo">Correo electrónico</label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    placeholder="tu correo@ejemplo.com"
+                    required>
+
+                <button type="button" id="btnEnviar" onclick="window.location.href='contraseña-usuaria-verificacion.html'">
+                    Enviar código 
+                </button>
+
+            </div>
+            <!-- Volver al login -->
+            <a href="./" class="iniciar">
+                Volver al inicio de sesión
+            </a>

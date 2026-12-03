@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="./estilos/usuaria.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Encabezado -->
+        <header>
+            <button class="menu" id="botonMenu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="panelMenu">☰</button>
+            <div class="notificacion">🔔<span></span></div>
+        </header>
+
+        <aside class="panel-menu" id="panelMenu" aria-label="Menú principal" hidden>
+            <div class="panel-menu-header">
+                <div class="panel-menu-avatar" aria-hidden="true">👤</div>
+                <div class="panel-menu-saludo">
+                    <strong>Hola, Usuaria</strong>
+                    <span>Estás protegida</span>
+                </div>
+                <button class="panel-menu-cerrar" id="cerrarMenu" type="button" aria-label="Cerrar menú">×</button>
+            </div>
+
+            <div class="panel-menu-lista">
+                <section class="menu-opcion">
+                    <span class="menu-icono" aria-hidden="true">👤</span>
+                    <div class="menu-opcion-texto">
+                        <h2>Mi perfil</h2>
+                        <p>Nombre, teléfono, correo y datos de la cuenta.</p>
+                    </div>
+                    <span class="menu-flecha" aria-hidden="true">›</span>
+                </section>
+                <section class="menu-opcion">
+                    <span class="menu-icono" aria-hidden="true">👑</span>
+                    <div class="menu-opcion-texto">
+                        <h2>Planes y beneficios</h2>
+                        <p>Consultar el plan actual y funciones adicionales.</p>
+                    </div>
+                    <span class="menu-flecha" aria-hidden="true">›</span>
+                </section>
+                <section class="menu-opcion">
+                    <span class="menu-icono" aria-hidden="true">🛡️</span>
+                    <div class="menu-opcion-texto">
+                        <h2>Seguridad y permisos</h2>
+                        <p>Permisos de ubicación, cámara, micrófono y notificaciones.</p>
+                    </div>
+                    <span class="menu-flecha" aria-hidden="true">›</span>
+                </section>
+                <section class="menu-opcion">
+                    <span class="menu-icono" aria-hidden="true">👥</span>
+                    <div class="menu-opcion-texto">
+                        <h2>Mi red de apoyo</h2>
+                        <p>Agregar, editar o eliminar contactos de confianza.</p>
+                    </div>
+                    <span class="menu-flecha" aria-hidden="true">›</span>
+                </section>
+                <section class="menu-opcion">
+                    <span class="menu-icono" aria-hidden="true">🔔</span>
+                    <div class="menu-opcion-texto">
+                        <h2>Notificaciones</h2>
+                        <p>Configurar avisos y alertas de la aplicación.</p>
+                    </div>
+                    <span class="menu-flecha" aria-hidden="true">›</span>
+                </section>
+                <section class="menu-opcion">
+                    <span class="menu-icono" aria-hidden="true">❔</span>
+                    <div class="menu-opcion-texto">
+                        <h2>Ayuda y soporte</h2>
+                        <p>Preguntas frecuentes y contacto con soporte.</p>
+                    </div>
+                    <span class="menu-flecha" aria-hidden="true">›</span>
+                </section>
+                <section class="menu-opcion">
+                    <span class="menu-icono" aria-hidden="true">⚙️</span>
+                    <div class="menu-opcion-texto">
+                        <h2>Configuración</h2>
+                        <p>Sonido SOS, apariencia y preferencias generales.</p>
+                    </div>
+                    <span class="menu-flecha" aria-hidden="true">›</span>
+                </section>
+                <a class="menu-opcion menu-opcion-salir" href="./principal.html">
+                    <span class="menu-icono" aria-hidden="true">🚪</span>
+                    <div class="menu-opcion-texto">
+                        <h2>Cerrar sesión</h2>
+                        <p>Salir de la cuenta de forma segura.</p>
+                    </div>
+                    <span class="menu-flecha" aria-hidden="true">›</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Bienvenida -->
+        <section class="bienvenida">
+            <h2>Hola, Usuaria</h2>
+            <p>Estás protegida</p>
+        </section>
+
+<!-- Botón SOS -->
+<section class="zona-sos">
+    <div class="circulo">
+        <button class="boton-sos" id="botonSOS" type="button" aria-describedby="instruccionSOS">
+            <span class="campana">📢</span>
+            <strong>SOS</strong>
+        </button>
+    </div>
+    <p class="instruccion-sos" id="instruccionSOS">Mantén presionado y desliza al menos 60 px en cualquier dirección</p>
+    <label class="modo-silencioso">
+        <input id="modoSilencioso" type="checkbox">
+        Activar SOS sin sonido
+    </label>
+    <button class="cancelar-alarma" id="cancelarAlarma" type="button" hidden>Cancelar alarma</button>
+    <p class="estado-alarma" id="estadoAlarma" role="status" aria-live="polite"></p>
+</section>
+
+<!-- Sonido de alarma -->
+<audio id="sonidoAlarma" src="./sonido/alarma-usuaria.wav" loop preload="auto"></audio>
+
+        <!-- Ubicación -->
+        <section class="ubicacion">
+            <div class="icono-ubicacion">🚺</div>
+
+            <div class="info-ubicacion">
+                <strong>Tu ubicación actual</strong>
+                <p>Ibagué, Tolima 📍</p>
+            </div>
+
+            <div class="flecha">❯</div>
+        </section>
+
+        <!-- Opciones principales -->
+        <section class="opciones">
+
+            <div class="tarjeta">
+                <span>👥</span>
+                <h3>Mi red<br>de apoyo</h3>
+            </div>
+
+            <div class="tarjeta">
+                <span>📍</span>
+                <h3>Consultar<br>ubicación</h3>
+            </div>
+
+            <div class="tarjeta">
+                <span>📑</span>
+                <h3>Historial<br>de alertas</h3>
+            </div>
+
+            <div class="tarjeta">
+                <span>⚙️</span>
+                <h3>Configuración</h3>
+            </div>
+
+        </section>
+
+        <!-- Navegación inferior -->
+        <nav class="navegacion">
+
+            <div class="nav-item activo">
+                <span>🏠</span>
+                <p>Inicio</p>
+            </div>
+
+            <div class="nav-item">
+                <span>📃</span>
+                <p>Historial</p>
+            </div>
+
+            <div class="nav-item">
+                <span>👤</span>
+                <p>Perfil</p>
+            </div>
+
+        </nav>
+
+    </div>
+<script src="./Java/usuaria.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificar código - SGW</title>
+    <link rel="stylesheet" href="./estilos/codigo-admin.css">
+</head>
+
+<body>
+
+    <main class="codigo-app">
+
+        <!-- ENCABEZADO -->
+
+        <section class="codigo-encabezado">
+            <div class="codigo-logo">
+                <img src="./imagenes/logo-inicio-sesion.png" alt="Logo SGW">
+            </div>
+
+            <h1>SGW</h1>
+
+            <p class="codigo-subtitulo">
+                A Smart Guardian for Women
+            </p>
+
+            <div class="codigo-etiqueta">
+                <span>✦</span>
+                PANEL ADMINISTRATIVO
+            </div>
+
+            <div class="codigo-mensaje">
+
+                <div class="codigo-icono-seguridad">
+                    ♡
+                </div>
+
+                <h3>Un paso más para recuperar tu acceso</h3>
+
+                <p>
+                    Estamos verificando tu identidad para
+                    proteger la seguridad de tu cuenta
+                    administrativa.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- VERIFICACIÓN -->
+
+        <section class="codigo-contenido">
+
+            <div class="codigo-icono">
+                <span>✉</span>
+                <div class="codigo-check">✓</div>
+            </div>
+
+            <span class="codigo-paso">
+                VERIFICACIÓN DE SEGURIDAD
+            </span>
+
+            <h2>Verifica tu correo</h2>
+
+            <p class="codigo-descripcion">
+                Hemos enviado un código de verificación
+                a tu correo electrónico. Ingrésalo para
+                continuar con la recuperación de tu contraseña.
+            </p>
+
+            <form id="formCodigo">
+
+                <label for="codigo">
+                    Código de verificación
+                </label>
+
+                <input
+                    type="text"
+                    id="codigo"
+                    name="codigo"
+                    placeholder="Ingresa los 6 dígitos"
+                    maxlength="6"
+                    minlength="6"
+                    pattern="[0-9]{6}"
+                    inputmode="numeric"
+                    required
+                >
+
+                <button type="submit">
+                    Verificar código
+                    <span>→</span>
+                </button>
+
+            </form>
+
+            <p class="codigo-reenviar">
+                ¿No recibiste el código?
+                <a href="#" id="reenviarCodigo">Reenviar código</a>
+            </p>
+
+            <a href="./contraseña-admin.html" class="codigo-volver">
+                ← Volver a recuperar contraseña
+            </a>
+
+            <div class="codigo-nota">
+
+                <span>🔒</span>
+
+                <p>
+                    Por seguridad, no compartas este código
+                    con otras personas.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- PIE DE PÁGINA -->
+
+        <footer class="codigo-footer">
+            © 2026 SGW - A Smart Guardian for Women
+        </footer>
+
+    </main>
+
+    <script src="./Java/codigo-admin.js"></script>
+
+</body>
+</html>
