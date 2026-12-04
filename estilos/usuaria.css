@@ -497,3 +497,12 @@ header {
     border-bottom: 0;
     text-decoration: none;
 }
+
+.tarjeta[href] {
+    text-decoration: none;
+}
+
+.tarjeta[href]:focus-visible {
+    outline: 3px solid var(--color-primario);
+    outline-offset: 3px;
+}

@@ -1,0 +1,422 @@
+:root {
+    --color-primario: #6E2CC6;
+    --color-fondo: #F3E9FF;
+    --color-suave: #E7D6FE;
+    --color-medio: #D8B6FD;
+    --color-acento: #C391FA;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    color: var(--color-primario);
+    background: linear-gradient(160deg, var(--color-suave) 0%, var(--color-medio) 100%);
+}
+
+.app {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    padding: 20px 16px 24px;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 36%, var(--color-acento) 0%, transparent 42%),
+        radial-gradient(ellipse at 100% 70%, var(--color-medio) 0%, transparent 45%),
+        linear-gradient(145deg, var(--color-fondo), var(--color-suave) 40%, var(--color-medio) 78%, var(--color-acento));
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 42px;
+}
+
+.volver {
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-fondo);
+    box-shadow: 0 4px 12px var(--color-primario);
+    color: var(--color-primario);
+    font-size: 34px;
+    line-height: 1;
+    text-decoration: none;
+}
+
+.notificacion {
+    position: relative;
+    display: flex;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid var(--color-suave);
+    border-radius: 50%;
+    background: var(--color-fondo);
+    box-shadow: 0 4px 12px var(--color-primario);
+}
+
+.bienvenida {
+    margin-top: 6px;
+    text-align: center;
+}
+
+.bienvenida h1 {
+    color: var(--color-primario);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.bienvenida p {
+    margin-top: 5px;
+    color: var(--color-primario);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.estado {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 78px;
+    padding: 12px;
+    margin-top: 18px;
+    border: 2px solid var(--color-medio);
+    border-radius: 20px;
+    background: var(--color-fondo);
+    box-shadow: 0 6px 0 var(--color-acento), 0 10px 16px var(--color-primario);
+}
+
+.escudo {
+    display: flex;
+    width: 46px;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.escudo svg {
+    width: 42px;
+    fill: var(--color-primario);
+    stroke: var(--color-acento);
+    stroke-width: 2;
+}
+
+.escudo .corazon {
+    fill: var(--color-fondo);
+    stroke: var(--color-fondo);
+}
+
+.estado h2 {
+    flex: 1;
+    min-width: 90px;
+    color: var(--color-primario);
+    font-size: 15px;
+}
+
+.controles-estado {
+    display: flex;
+    flex-shrink: 0;
+    padding: 3px;
+    border: 2px solid var(--color-suave);
+    border-radius: 999px;
+    background: #fff;
+}
+
+.controles-estado button {
+    min-height: 38px;
+    padding: 0 11px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--color-primario);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.controles-estado .seleccionado {
+    background: var(--color-primario);
+    box-shadow: 0 3px 8px rgba(110, 44, 198, 0.3);
+    color: var(--color-fondo);
+}
+
+.contactos {
+    margin-top: 24px;
+}
+
+.contactos-encabezado {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 36px;
+    margin-bottom: 10px;
+}
+
+.icono-grupo {
+    min-width: 36px;
+    color: var(--color-primario);
+    font-size: 25px;
+    text-align: center;
+}
+
+.contactos-encabezado h2 {
+    flex: 1;
+    color: var(--color-primario);
+    font-size: 16px;
+}
+
+.separador {
+    align-self: stretch;
+    width: 1px;
+    background: var(--color-medio);
+}
+
+.icono-agregar {
+    color: var(--color-primario);
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.lista-contactos {
+    display: grid;
+    gap: 10px;
+    list-style: none;
+}
+
+.contacto {
+    display: grid;
+    grid-template-columns: 58px minmax(0, 1fr) 1px 38px;
+    align-items: center;
+    gap: 10px;
+    min-height: 82px;
+    padding: 8px 10px;
+    border: 2px solid var(--color-medio);
+    border-radius: 19px;
+    background: linear-gradient(145deg, var(--color-fondo), var(--color-suave));
+    box-shadow: 0 5px 0 var(--color-acento), 0 9px 16px var(--color-primario);
+}
+
+.avatar {
+    display: grid;
+    width: 56px;
+    height: 56px;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(145deg, var(--color-acento), var(--color-primario));
+    box-shadow: 0 3px 8px var(--color-primario);
+}
+
+.avatar svg {
+    width: 34px;
+    fill: var(--color-fondo);
+}
+
+.datos-contacto {
+    display: grid;
+    gap: 3px;
+    min-width: 0;
+}
+
+.datos-contacto strong {
+    overflow: hidden;
+    color: var(--color-primario);
+    font-size: 16px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.datos-contacto span {
+    overflow: hidden;
+    color: var(--color-primario);
+    font-size: 14px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.eliminar {
+    display: grid;
+    width: 34px;
+    height: 38px;
+    place-items: center;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: var(--color-primario);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.eliminar:hover {
+    background: var(--color-medio);
+}
+
+.lista-vacia {
+    padding: 20px 8px;
+    border: 2px solid var(--color-medio);
+    border-radius: 19px;
+    background: var(--color-fondo);
+    color: var(--color-primario);
+    text-align: center;
+}
+
+.agregar {
+    display: flex;
+    width: 100%;
+    min-height: 60px;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    border: 2px solid var(--color-medio);
+    border-radius: 19px;
+    background: radial-gradient(circle at 50% 28%, var(--color-acento), var(--color-primario) 72%);
+    box-shadow: 0 8px 18px var(--color-primario);
+    color: var(--color-fondo);
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.agregar span {
+    font-size: 24px;
+}
+
+.dialogo {
+    width: min(360px, calc(100% - 32px));
+    margin: auto;
+    padding: 22px;
+    border: 2px solid var(--color-medio);
+    border-radius: 20px;
+    background: var(--color-fondo);
+    color: var(--color-primario);
+    box-shadow: 0 10px 24px var(--color-primario);
+}
+
+.dialogo::backdrop {
+    background: rgba(76, 29, 149, 0.4);
+    backdrop-filter: blur(2px);
+}
+
+.dialogo h2 {
+    margin-bottom: 16px;
+    font-size: 20px;
+}
+
+.dialogo label {
+    display: block;
+    margin: 12px 0 5px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.dialogo input {
+    width: 100%;
+    min-height: 42px;
+    padding: 8px 10px;
+    border: 1px solid var(--color-medio);
+    border-radius: 12px;
+    background: #fff;
+    font: inherit;
+}
+
+.acciones-dialogo {
+    display: flex;
+    justify-content: end;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.acciones-dialogo button {
+    min-height: 40px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 14px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.cancelar {
+    background: var(--color-suave);
+    color: var(--color-primario);
+}
+
+.guardar {
+    background: var(--color-primario);
+    color: var(--color-fondo);
+}
+
+:is(a, button, input):focus-visible {
+    outline: 3px solid var(--color-primario);
+    outline-offset: 3px;
+}
+
+@media (max-width: 380px) {
+    .app {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .estado {
+        flex-wrap: wrap;
+    }
+
+    .estado h2 {
+        min-width: 0;
+    }
+
+    .controles-estado {
+        margin-left: auto;
+    }
+
+    .contacto {
+        grid-template-columns: 48px minmax(0, 1fr) 1px 32px;
+        gap: 7px;
+        padding-right: 7px;
+        padding-left: 7px;
+    }
+
+    .avatar {
+        width: 46px;
+        height: 46px;
+    }
+
+    .avatar svg {
+        width: 30px;
+    }
+
+    .datos-contacto strong {
+        font-size: 14px;
+    }
+
+    .datos-contacto span {
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 600px) {
+    body {
+        padding: 24px;
+    }
+
+    .app {
+        min-height: 820px;
+        border-radius: 36px;
+        box-shadow: 0 20px 50px rgba(110, 44, 198, 0.3);
+    }
+}
